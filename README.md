@@ -27,10 +27,10 @@ Read it at three depths on **[research.oldrich.me](https://research.oldrich.me/)
   α_G ≡ G m_e² / (ℏ c)  =  (4/3) · α²¹ · exp(−5α/2)
   ```
 
-  With CODATA 2022 inputs it gives `G = 6.674312278 × 10⁻¹¹ m³ kg⁻¹ s⁻²`: 1.84 parts per million (0.08σ) above the CODATA
-  2022 value and 1.16σ above the 2026 NIST measurement.
+  With CODATA 2022 inputs it gives `G = 6.674312278 × 10⁻¹¹ m³ kg⁻¹ s⁻²`: 1.84 parts per million (0.08 standard deviations) above
+  the CODATA 2022 value and 1.16 standard deviations above the 2026 NIST measurement.
 - The honest grade: the power 21 is fixed by the size of the number, but the factors 4/3 and exp(−5α/2) were chosen with `G`
-  already known. Counted against the formula search that found them, the agreement alone is weak evidence (about 1–2σ).
+  already known. Counted against the formula search that found them, the agreement alone is weak evidence (about one to two standard deviations).
   What makes the formula worth testing: if it is a law, `G` follows from `α` and `m_e` about six thousand times more precisely
   than `G` can be measured today — so the next measurements of `G` can kill it.
 - I have no physics degree. The research is AI-generated under my direction, and nearly all of the work was verification:
@@ -48,7 +48,7 @@ Read it at three depths on **[research.oldrich.me](https://research.oldrich.me/)
 3. **Neutrinos.** Real lepton mass couplings give a CP phase of 0° or 180° (no symmetry is yet known to enforce them); the
    registered neutrino mass-sum band is corrected to 87.76–89.02 meV (a splitting-convention error).
 4. **Dated predictions and the data that decide them** (windows approximate; registration dates and falsifiers in the paper,
-   Table "calendar", and in [`2026-10/registration_ledger.md`](2026-10/registration_ledger.md)):
+   Table VI, and in [`2026-10/registration_ledger.md`](2026-10/registration_ledger.md)):
 
    | Prediction (premises) | Deciding data; window |
    |---|---|
@@ -78,9 +78,9 @@ without review in July 2026. The Zenodo records are the citable archive.
 | `2026-10/*.json` | numerical supplement: five-loop RG polynomials, fixed-point series, frozen calibrated read, quartic dual and boundaries |
 | `2026-10/registration_ledger.md` | dated internal registrations behind the predictions |
 | `2026-10/README.md`, `2026-10/SHA256SUMS` | deposit guide, checksums |
-| look-elsewhere audit (53 MB) | asset of the GitHub release `paper-2026-10` and of the Zenodo record |
+| `lookelsewhere-audit.tar.gz` (53 MB) | asset of the GitHub release `paper-2026-10` and of the Zenodo record |
 | `paper.pdf`, `paper_source/`, `public_proof_package/` | May 2026 paper and its search package (its statistical reading is superseded by the October paper, section "Agreement is not a discovery significance") |
-| `README-2026-05.md`, `FAQ.md` | README and FAQ as written for the May paper |
+| `README-2026-05.md`, `FAQ-2026-05.md` | README and FAQ as written for the May paper, kept verbatim; superseded where the October paper differs (`FAQ.md` points there) |
 
 ## How to cite
 
