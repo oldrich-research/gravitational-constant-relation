@@ -1,3 +1,5 @@
+> This FAQ was written for the May 2026 paper (DOI 10.5281/zenodo.20120946). For the current state see the October 2026 paper, DOI [10.5281/zenodo.23157146](https://doi.org/10.5281/zenodo.23157146), and [research.oldrich.me](https://research.oldrich.me/).
+
 # FAQ — anticipated questions about the Newton-G paper
 
 **Status:** draft v1 (reconstructed after 2026-05-21 server-restart incident). Living document — append new questions as they surface from outreach.

@@ -1,85 +1,110 @@
-# A High-Precision Phenomenological Relation for Newton's Constant
+# Newton's constant from the fine-structure constant — the G-DECODE papers
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20120946.svg)](https://doi.org/10.5281/zenodo.20120946)
+[![DOI October 2026](https://zenodo.org/badge/DOI/10.5281/zenodo.23157146.svg)](https://doi.org/10.5281/zenodo.23157146)
+[![DOI May 2026](https://zenodo.org/badge/DOI/10.5281/zenodo.20120946.svg)](https://doi.org/10.5281/zenodo.20120946)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
-![cover](assets/cover.png)
+A layman directing commercially available AI wrote down a formula that predicts the strength of gravity — a number physicists
+have measured for 340 years and never predicted. This repository holds the two papers that state the formula, test it, and
+list the measurements that can kill it.
 
-A single closed-form expression that reproduces Newton's gravitational constant `G` from the electron mass, the reduced Planck constant, the speed of light, and the fine-structure constant alone:
+**Latest: October 2026** — *The gravitational coupling of the electron as a power of the fine-structure constant: the relation
+α_G = (4/3) α²¹ exp(−5α/2), its B₃ heat-kernel form, and falsifiable predictions* — DOI
+[10.5281/zenodo.23157146](https://doi.org/10.5281/zenodo.23157146). Files in [`2026-10/`](2026-10/).
 
-```
-G  =  (4/3) · (ℏ c / m_e²) · α²¹ · exp(−5α/2)
-```
+Read it at three depths on **[research.oldrich.me](https://research.oldrich.me/)**:
+[for everyone](https://research.oldrich.me/explained/) · [facts](https://research.oldrich.me/facts/) ·
+[theory](https://research.oldrich.me/theory/) — also [in Czech](https://research.oldrich.me/cs/).
 
-Evaluated at CODATA 2022, this matches the measured value of `G` to within the 2.2 × 10⁻⁵ relative uncertainty of the CODATA value itself. The relation was discovered by an exhaustive bounded equation search through 2.67 billion raw expressions yielding 777,191 canonical-unique survivors at enumeration cost cap C=21 (jl15 engine, completed 2026-05-20), and survived a battery of sham-parity, swap, and family-classification tests designed to rule out numerical accidents.
+## In plain words
 
-**Bounded enumeration progression (jl15 publication baseline):**
+- Between two electrons, gravity is weaker than their electric repulsion by a factor of about 10⁴³. Standard physics treats
+  the three numbers behind that gap — Newton's constant `G`, the fine-structure constant `α ≈ 1/137` and the electron mass
+  `m_e` — as independent. The question: does the strength of electromagnetism fix the strength of gravity?
+- The formula has no adjustable parameter:
 
-| Cost cap | Wall time | Canonical-unique kept | Growth factor | sham₄₀ match-or-beat |
-|---:|---:|---:|---:|---:|
-| C18 | 4 h 35 m | 362,163 | 1.42 | 0 / 256 |
-| C19 | 8 h 54 m | 501,872 | 1.39 | 1 / 256 |
-| C20 | 28 h 12 m | 654,957 | 1.31 | 1 / 256 |
-| C21 | 85 h 24 m | 777,191 | 1.19 | 1 / 256 |
+  ```
+  α_G ≡ G m_e² / (ℏ c)  =  (4/3) · α²¹ · exp(−5α/2)
+  ```
 
-Canonical G `(4/3)·α²¹·exp(−5α/2)` holds rank-1 at budget=40 throughout C18→C21 with rel_err = 1.85 × 10⁻⁶ stable; the growth factor narrows monotonically (1.42 → 1.19), which is the engine signature of a real canonical attractor whose basin contracts as enumeration depth grows. The single persistent sham match at budget=40 from C19 onward (`sham₄₀ = 1 / 256`) is classified `TRASH_BROAD_GRAMMAR` — a structurally broader expression that numerically matches one random sham target, not a physically motivated alternative. This is disclosed for full audit transparency.
+  With CODATA 2022 inputs it gives `G = 6.674312278 × 10⁻¹¹ m³ kg⁻¹ s⁻²`: 1.84 parts per million (0.08σ) above the CODATA
+  2022 value and 1.16σ above the 2026 NIST measurement.
+- The honest grade: the power 21 is fixed by the size of the number, but the factors 4/3 and exp(−5α/2) were chosen with `G`
+  already known. Counted against the formula search that found them, the agreement alone is weak evidence (about 1–2σ).
+  What makes the formula worth testing: if it is a law, `G` follows from `α` and `m_e` about six thousand times more precisely
+  than `G` can be measured today — so the next measurements of `G` can kill it.
+- I have no physics degree. The research is AI-generated under my direction, and nearly all of the work was verification:
+  independent recomputation, adversarial review, and an audit of the formula search (October paper, Appendix A).
 
-Every cell in this table is a hashed, bundled artifact, not a claim taken on faith: the per-cost CSV ledgers for `C18`–`C21` live in `public_proof_package/av6_outputs/c{18,19,20,21}/`, checksummed in `public_proof_package/manifest.json`; the `C21` row's provenance (source run, restart timeline, and a field-by-field reproduction of this row from the bundled files) is in `public_proof_package/av6_outputs/c21/PROVENANCE.md`.
+## What the October paper adds
 
-An arXiv `physics.gen-ph` submission (id 7578736, 2026-05-15) was declined by arXiv moderation without technical engagement — see [FAQ.md](FAQ.md), "What happened with arXiv?", for the full account including the rejection letter's wording. The Zenodo deposit above is the canonical versioned archive.
+1. **An exact form.** The right-hand side equals `(4/3)(7/4π)²¹` times the inverse square of the Spin(7) heat-kernel density
+   at the identity at time `α/7`, with a relative remainder below 10⁻⁸⁰⁰⁰: `dim B₃ = 21` gives the power and `|ρ|² = 35/4` the
+   exponent. The time and the prefactor are inputs — a target for a mechanism, not a mechanism.
+2. **A five-loop computation.** For one proposed source, a five-dimensional conformal field theory of cubic O(7)×F₄ scalars,
+   the renormalization group is assembled to five loops and validated exactly against known limits; calibrated resummation
+   gives `Δ_Φ = 1.576 ± 0.099` at d = 5, conditional on the fixed point existing. Under stated premises its real branch ends
+   between four and six dimensions, and weakly coupled scalar compactification cannot carry its exponent to four dimensions.
+3. **Neutrinos.** Real lepton mass couplings give a CP phase of 0° or 180° (no symmetry is yet known to enforce them); the
+   registered neutrino mass-sum band is corrected to 87.76–89.02 meV (a splitting-convention error).
+4. **Dated predictions and the data that decide them** (windows approximate; registration dates and falsifiers in the paper,
+   Table "calendar", and in [`2026-10/registration_ledger.md`](2026-10/registration_ledger.md)):
 
-The paper documents what the relation does and does not claim. It claims that the closed form is an empirical match to seven significant figures with no free parameters. It does **not** claim a derivation from first principles, nor a mechanism. The exponents `(21, 5/2)` are reported as a phenomenological fingerprint with a discussion of which symmetry-group dimensions (B₃, SO(7), SO(8)) make those integers structurally natural, and a transparent ledger of what would be required to upgrade the relation from coincidence to mechanism.
+   | Prediction (premises) | Deciding data; window |
+   |---|---|
+   | `G` as above (H1) | ≥ 2 independent 10-ppm methods; no date |
+   | normal neutrino mass ordering (one mass-term sign, not derived) | JUNO high statistics, ~2031 |
+   | leptonic CP phase 0° or 180° (H5) | Hyper-K (aim 2028), DUNE (beam 2031) |
+   | Σm_ν = 87.76–89.02 meV (H3, heavier assignment) | DESI, Euclid, CMB — already outside the 95% limits within ΛCDM (2.8σ); 0.8–1.4σ within w₀w_aCDM |
+   | m_ββ in 3.4–5.4, 5.8–7.8, 15.2–16.3 or 17.7–18.6 meV (H3, H5, Majorana) | tonne-scale neutrinoless double-beta searches |
+   | scalar of mass 4.8102 × 10⁻¹¹ eV (H3) | low-mass black-hole spins and ages |
 
----
+5. **What the programme refuted** in its own earlier claims (October paper, "What this programme refuted").
 
-## Statement of AI Authorship
+Not established: the physical source of 21, α/7 and 4/3; the five-dimensional theory itself; the neutrino assignment; a
+symmetry forcing real lepton couplings.
 
-**This research and the manuscript were carried out by an orchestration of AI agents under the named author's direction.**
+## Publication status
 
-The author is an independent researcher, not a physicist. He set the question — *"is there a closed-form expression for G in the known fundamental constants?"* — and provided direction, sanity checks, and the final go/no-go on every public artifact. He did not derive the equation, write the search engine, run the enumeration, perform the sham-parity tests, or draft the paper. Those were done by Claude, GPT, Gemini, and Deepseek agents working in a multi-model council with adversarial review and quorum gates.
-
-The point of releasing this paper as-is is not to claim that the author personally did physics he is not trained to do. The point is the opposite: to demonstrate that a layperson, given a frontier-model AI orchestration, can pose a serious physics question and have it carried end-to-end through literature survey, hypothesis generation, exhaustive symbolic search, falsification testing, manuscript drafting, and self-publication — with the human acting only as director and gatekeeper.
-
-If the relation turns out to be a coincidence, that fact will also have been discovered by AI agents, and that is the result. The author's contribution is the question and the responsibility for publication; the work is the agents'.
-
----
+Not peer-reviewed. arXiv declined the May paper (submission 7578736, May 2026); J. Physics Communications desk-rejected it
+without review in July 2026. The Zenodo records are the citable archive.
 
 ## Repository contents
 
-| Path | Description |
+| Path | What |
 |---|---|
-| `paper.pdf` | Final compiled manuscript (twocolumn, pdfLaTeX) |
-| `paper_source/paper.tex` | LaTeX source |
-| `paper_source/preamble.tex` | LaTeX preamble (hyperref, microtype, amsmath, etc.) |
-| `public_proof_package/` | Full reproducibility bundle: search engine source, CSV ledgers, sham-parity outputs, benchmark JSON, scope statement |
-| `assets/cover.png` | Cover image (B₃ root system silhouette with the α-decay envelope) |
-| `LICENSE` | CC-BY 4.0 |
-
-The `public_proof_package/` directory contains the bounded-equation-search engine (`av6_engine/`), the canonical declared prior, the top-candidate CSV ledgers under CODATA 2022 and NIST 2026 benchmarks, the mechanism-gap routes table, and a `SCOPE.md` that states explicitly what the paper does and does not claim.
+| `2026-10/paper.pdf` | October 2026 paper (32 pages) |
+| `2026-10/latex-source.tar.gz` | LaTeX source, figure scripts, arithmetic check |
+| `2026-10/*.json` | numerical supplement: five-loop RG polynomials, fixed-point series, frozen calibrated read, quartic dual and boundaries |
+| `2026-10/registration_ledger.md` | dated internal registrations behind the predictions |
+| `2026-10/README.md`, `2026-10/SHA256SUMS` | deposit guide, checksums |
+| look-elsewhere audit (53 MB) | asset of the GitHub release `paper-2026-10` and of the Zenodo record |
+| `paper.pdf`, `paper_source/`, `public_proof_package/` | May 2026 paper and its search package (its statistical reading is superseded by the October paper, section "Agreement is not a discovery significance") |
+| `README-2026-05.md`, `FAQ.md` | README and FAQ as written for the May paper |
 
 ## How to cite
 
 ```bibtex
+@misc{dvorak2026october,
+  author    = {Dvo{\v r}{\'a}k, Old{\v r}ich},
+  title     = {The gravitational coupling of the electron as a power of the fine-structure constant: the relation $\alpha_G = (4/3)\alpha^{21}e^{-5\alpha/2}$, its $B_3$ heat-kernel form, and falsifiable predictions},
+  year      = 2026,
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.23157146},
+  url       = {https://doi.org/10.5281/zenodo.23157146}
+}
 @misc{dvorak2026gnewton,
-  author       = {Dvo{\v r}{\'a}k, Old{\v r}ich},
-  title        = {A High-Precision Phenomenological Relation for Newton's Constant},
-  year         = 2026,
-  publisher    = {Zenodo},
-  doi          = {10.5281/zenodo.20120946},
-  url          = {https://doi.org/10.5281/zenodo.20120946}
+  author    = {Dvo{\v r}{\'a}k, Old{\v r}ich},
+  title     = {A High-Precision Phenomenological Relation for Newton's Constant},
+  year      = 2026,
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.20120946},
+  url       = {https://doi.org/10.5281/zenodo.20120946}
 }
 ```
 
-The DOI `10.5281/zenodo.20120946` resolves to the published version. The all-versions concept DOI `10.5281/zenodo.20120945` resolves to whichever version is current; for citation purposes prefer the version DOI to lock the exact snapshot that was reviewed.
+## Contact and license
 
-## Questions?
+Oldřich Dvořák — `oldrich@oldrich.me`. Content: Creative Commons Attribution 4.0 International (CC BY 4.0).
 
-See [FAQ.md](FAQ.md) — anticipated questions about the result, the verification, AI authorship, the arXiv decline, and the broader research programme.
-
-## Contact
-
-Oldřich Dvořák — independent researcher — `oldrich@oldrich.me`
-
-## License
-
-Creative Commons Attribution 4.0 International (CC BY 4.0). You may copy, redistribute, remix, transform, and build upon the material in any medium, including commercially, provided appropriate credit is given.
+This is the first result of the larger system I am building — the first one out, not the last.

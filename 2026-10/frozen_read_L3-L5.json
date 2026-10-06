@@ -1,0 +1,5826 @@
+{
+  "3": {
+    "omega_low": {
+      "status": "OUT-OF-RANGE",
+      "estimate": 0.6052468638386445,
+      "error": null,
+      "uncalibrated_scaled_error": 0.701289365755735,
+      "base_error": 0.37695599011217557,
+      "badness": 51.212512847621255,
+      "admissible": 24,
+      "family_medians": {
+        "Pade": 0.5946137877232731,
+        "PBL": 0.700928897773012,
+        "CM": 0.6052468638386445
+      },
+      "accepted": [
+        {
+          "family": "Pade",
+          "name": "full[2/1]",
+          "value": 1.0016491796826554
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[2/1]:b=0.0",
+          "value": 1.0023956024883738
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[2/1]:b=1.0",
+          "value": 1.0021599474225253
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[2/1]:b=2.0",
+          "value": 1.0020364067477956
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[2/1]:b=4.0",
+          "value": 1.0019097420575662
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[2/1]:b=8.0",
+          "value": 1.0018065304913746
+        },
+        {
+          "family": "Pade",
+          "name": "full[1/2]",
+          "value": 0.1875783957638908
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[1/2]:b=0.0",
+          "value": 0.4000512650546495
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[1/2]:b=1.0",
+          "value": 0.3420807478694368
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[1/2]:b=2.0",
+          "value": 0.308220485161412
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[1/2]:b=4.0",
+          "value": 0.27076579594043293
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[1/2]:b=8.0",
+          "value": 0.23836669762035126
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=0.0:a=0.5",
+          "value": 0.1614685734645025
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=0.0:a=1.0",
+          "value": 0.5936144493253752
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=0.0:a=2.0",
+          "value": 0.7422229156187305
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=0.0:a=4.0",
+          "value": 0.7000096696121505
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=2.0:a=0.5",
+          "value": 0.4863360044112822
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=2.0:a=1.0",
+          "value": 0.697671801566394
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=2.0:a=2.0",
+          "value": 0.672662287421924
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=2.0:a=4.0",
+          "value": 0.5368833329282683
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=4.0:a=0.5",
+          "value": 0.6168792783519137
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=4.0:a=1.0",
+          "value": 0.6903325928264794
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=4.0:a=2.0",
+          "value": 0.5885941899894209
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=4.0:a=4.0",
+          "value": 0.43132155690355534
+        }
+      ],
+      "rejected": [],
+      "order": 3,
+      "partial_sums": [
+        1.0,
+        1.0861078153686827,
+        -3.3236897854805854
+      ]
+    },
+    "omega_high": {
+      "status": "OUT-OF-RANGE",
+      "estimate": 1.8981480573414546,
+      "error": null,
+      "uncalibrated_scaled_error": 1.120277129104991,
+      "base_error": 0.6021696535305605,
+      "badness": 3.6574662954737187,
+      "admissible": 18,
+      "family_medians": {
+        "Pade": 1.9985892437586628,
+        "PBL": 1.8981480573414546,
+        "CM": 1.5755574973700561
+      },
+      "accepted": [
+        {
+          "family": "Pade",
+          "name": "full[2/1]",
+          "value": 1.9985892437586628
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[2/1]:b=0.0",
+          "value": 1.8288697161324503
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[2/1]:b=1.0",
+          "value": 1.872232486972523
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[2/1]:b=2.0",
+          "value": 1.8981480573414546
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[2/1]:b=4.0",
+          "value": 1.9275095742365274
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[2/1]:b=8.0",
+          "value": 1.953824210759459
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=0.0:a=0.5",
+          "value": 2.7838827139111606
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=0.0:a=1.0",
+          "value": 1.8919061138342181
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=0.0:a=2.0",
+          "value": 1.6159462468655788
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=0.0:a=4.0",
+          "value": 1.5147443377664263
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=2.0:a=0.5",
+          "value": 2.099993038544566
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=2.0:a=1.0",
+          "value": 1.6458426502257557
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=2.0:a=2.0",
+          "value": 1.4710478652738774
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=2.0:a=4.0",
+          "value": 1.251763948427164
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=4.0:a=0.5",
+          "value": 1.8200168653609665
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=4.0:a=1.0",
+          "value": 1.5351687478745335
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=4.0:a=2.0",
+          "value": 1.3328512060436017
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=4.0:a=4.0",
+          "value": 1.0488173479602647
+        }
+      ],
+      "rejected": [
+        {
+          "name": "full[1/2]",
+          "defect": "pole in [0,1]"
+        },
+        {
+          "name": "PBL:full[1/2]:b=0.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:full[1/2]:b=1.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:full[1/2]:b=2.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:full[1/2]:b=4.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:full[1/2]:b=8.0",
+          "defect": "positive-axis pole"
+        }
+      ],
+      "order": 3,
+      "partial_sums": [
+        2.7791972543756116,
+        -0.8564582450496188,
+        12.44082920605183
+      ]
+    },
+    "Ominus": {
+      "status": "OUT-OF-RANGE",
+      "estimate": 1.2512966674658377,
+      "error": null,
+      "uncalibrated_scaled_error": 1.1762105621804169,
+      "base_error": 0.632234907154646,
+      "badness": 24.660831228521545,
+      "admissible": 36,
+      "family_medians": {
+        "Pade": 1.249066535818565,
+        "PBL": 1.2512966674658377,
+        "CM": 1.5514522026352529
+      },
+      "accepted": [
+        {
+          "family": "Pade",
+          "name": "full[2/1]",
+          "value": 1.249066535818565
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[2/1]:b=0.0",
+          "value": 1.2532542869048853
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[2/1]:b=1.0",
+          "value": 1.2519829729078356
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[2/1]:b=2.0",
+          "value": 1.2512966674658363
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[2/1]:b=4.0",
+          "value": 1.2505794458420936
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[2/1]:b=8.0",
+          "value": 1.2499857019165819
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=0.0:a=0.5",
+          "value": 0.21185503747487433
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=0.0:a=1.0",
+          "value": 0.9918072637736153
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=0.0:a=2.0",
+          "value": 1.5319123749460921
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=0.0:a=4.0",
+          "value": 1.9832520079622251
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=2.0:a=0.5",
+          "value": 0.8348914540211209
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=2.0:a=1.0",
+          "value": 1.489742773225558
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=2.0:a=2.0",
+          "value": 2.0144846176062052
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=2.0:a=4.0",
+          "value": 2.50577209595545
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=4.0:a=0.5",
+          "value": 1.204444706133091
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=4.0:a=1.0",
+          "value": 1.8040014569535396
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=4.0:a=2.0",
+          "value": 2.3276933971111404
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=4.0:a=4.0",
+          "value": 2.8100637319231696
+        },
+        {
+          "family": "Pade",
+          "name": "anomalous[2/1]",
+          "value": 1.249066535818565
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[2/1]:b=0.0",
+          "value": 1.2532542869048968
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[2/1]:b=1.0",
+          "value": 1.2519829729078356
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[2/1]:b=2.0",
+          "value": 1.251296667465839
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[2/1]:b=4.0",
+          "value": 1.250579445842095
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[2/1]:b=8.0",
+          "value": 1.249985701916582
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=0.0:a=0.5",
+          "value": 0.18932945830554626
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=0.0:a=1.0",
+          "value": 0.9268549239920789
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=0.0:a=2.0",
+          "value": 1.383779469775356
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=0.0:a=4.0",
+          "value": 1.7086665146089255
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=2.0:a=0.5",
+          "value": 0.7713871444902747
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=2.0:a=1.0",
+          "value": 1.3370021477250578
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=2.0:a=2.0",
+          "value": 1.7233474037691794
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=2.0:a=4.0",
+          "value": 2.048041889012522
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=4.0:a=0.5",
+          "value": 1.0945908814563023
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=4.0:a=1.0",
+          "value": 1.5709920303244136
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=4.0:a=2.0",
+          "value": 1.9311669300081666
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=4.0:a=4.0",
+          "value": 2.2426441176192617
+        }
+      ],
+      "rejected": [
+        {
+          "name": "full[1/2]",
+          "defect": "pole in [0,1]"
+        },
+        {
+          "name": "PBL:full[1/2]:b=0.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:full[1/2]:b=1.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:full[1/2]:b=2.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:full[1/2]:b=4.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:full[1/2]:b=8.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "anomalous[1/2]",
+          "defect": "pole in [0,1]"
+        },
+        {
+          "name": "PBL:anomalous[1/2]:b=0.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:anomalous[1/2]:b=1.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:anomalous[1/2]:b=2.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:anomalous[1/2]:b=4.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:anomalous[1/2]:b=8.0",
+          "defect": "positive-axis pole"
+        }
+      ],
+      "order": 3,
+      "partial_sums": [
+        1.2389493820858788,
+        1.4985639565333513,
+        -4.90374724838021
+      ]
+    },
+    "Oplus": {
+      "status": "OUT-OF-RANGE",
+      "estimate": 4.236525272749686,
+      "error": null,
+      "uncalibrated_scaled_error": 0.47965925617200006,
+      "base_error": 0.2578257116902636,
+      "badness": 3.0735409603150203,
+      "admissible": 43,
+      "family_medians": {
+        "Pade": 4.236525272749686,
+        "PBL": 4.243841656632652,
+        "CM": 4.1367598843769215
+      },
+      "accepted": [
+        {
+          "family": "Pade",
+          "name": "full[2/1]",
+          "value": 4.236525272749685
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[2/1]:b=0.0",
+          "value": 4.25375546378226
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[2/1]:b=1.0",
+          "value": 4.249426734436724
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[2/1]:b=2.0",
+          "value": 4.246818469765163
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[2/1]:b=4.0",
+          "value": 4.243841656632652
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[2/1]:b=8.0",
+          "value": 4.2411521599326605
+        },
+        {
+          "family": "Pade",
+          "name": "full[1/2]",
+          "value": 4.247000868863795
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=0.0:a=0.5",
+          "value": 4.180149496873812
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=0.0:a=1.0",
+          "value": 4.2268775276161055
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=0.0:a=2.0",
+          "value": 4.207144454183304
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=0.0:a=4.0",
+          "value": 4.159071612640708
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=2.0:a=0.5",
+          "value": 4.212275272925459
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=2.0:a=1.0",
+          "value": 4.204238880984789
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=2.0:a=2.0",
+          "value": 4.156936079419018
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=2.0:a=4.0",
+          "value": 4.106287117342213
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=4.0:a=0.5",
+          "value": 4.211441483162907
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=4.0:a=1.0",
+          "value": 4.177365327595717
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=4.0:a=2.0",
+          "value": 4.12474880535923
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=4.0:a=4.0",
+          "value": 4.079613306101117
+        },
+        {
+          "family": "Pade",
+          "name": "anomalous[2/1]",
+          "value": 4.236525272749686
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[2/1]:b=0.0",
+          "value": 4.253755463782271
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[2/1]:b=1.0",
+          "value": 4.2494267344367245
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[2/1]:b=2.0",
+          "value": 4.246818469765165
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[2/1]:b=4.0",
+          "value": 4.243841656632654
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[2/1]:b=8.0",
+          "value": 4.241152159932661
+        },
+        {
+          "family": "Pade",
+          "name": "anomalous[1/2]",
+          "value": 3.6581275334251098
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[1/2]:b=0.0",
+          "value": 3.838443850047617
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[1/2]:b=1.0",
+          "value": 3.7989244389479917
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[1/2]:b=2.0",
+          "value": 3.773863721658299
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[1/2]:b=4.0",
+          "value": 3.743675475292683
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[1/2]:b=8.0",
+          "value": 3.7144854694868545
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=0.0:a=0.5",
+          "value": 4.157623917704484
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=0.0:a=1.0",
+          "value": 4.161925187834568
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=0.0:a=2.0",
+          "value": 4.059011549012567
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=0.0:a=4.0",
+          "value": 3.8844861192874083
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=2.0:a=0.5",
+          "value": 4.148770963394613
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=2.0:a=1.0",
+          "value": 4.051498255484289
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=2.0:a=2.0",
+          "value": 3.8657988655819917
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=2.0:a=4.0",
+          "value": 3.648556910399285
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=4.0:a=0.5",
+          "value": 4.1015876584861175
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=4.0:a=1.0",
+          "value": 3.9443559009665905
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=4.0:a=2.0",
+          "value": 3.7282223382562565
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=4.0:a=4.0",
+          "value": 3.5121936917972096
+        }
+      ],
+      "rejected": [
+        {
+          "name": "PBL:full[1/2]:b=0.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:full[1/2]:b=1.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:full[1/2]:b=2.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:full[1/2]:b=4.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:full[1/2]:b=8.0",
+          "defect": "positive-axis pole"
+        }
+      ],
+      "order": 3,
+      "partial_sums": [
+        4.148479364052949,
+        4.507137979517263,
+        3.4047860341178198
+      ]
+    },
+    "DeltaPhi": {
+      "status": "OUT-OF-RANGE",
+      "estimate": 1.5850475189605122,
+      "error": null,
+      "uncalibrated_scaled_error": 0.1325124788010088,
+      "base_error": 0.07122790546641689,
+      "badness": 2.9655520758134912,
+      "admissible": 43,
+      "family_medians": {
+        "Pade": 1.58983804079549,
+        "PBL": 1.568472391652327,
+        "CM": 1.5850475189605122
+      },
+      "accepted": [
+        {
+          "family": "Pade",
+          "name": "full[2/1]",
+          "value": 1.5702113183858613
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[2/1]:b=0.0",
+          "value": 1.5661273244715825
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[2/1]:b=1.0",
+          "value": 1.5671498978989622
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[2/1]:b=2.0",
+          "value": 1.56776703333616
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[2/1]:b=4.0",
+          "value": 1.5684723916523264
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[2/1]:b=8.0",
+          "value": 1.5691106972311548
+        },
+        {
+          "family": "Pade",
+          "name": "full[1/2]",
+          "value": 1.6094647632051187
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[1/2]:b=0.0",
+          "value": 1.6186702886575473
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[1/2]:b=1.0",
+          "value": 1.613664208088079
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[1/2]:b=2.0",
+          "value": 1.611927807440117
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[1/2]:b=4.0",
+          "value": 1.6106524389364496
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[1/2]:b=8.0",
+          "value": 1.609956986090463
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=0.0:a=0.5",
+          "value": 1.5906789137528443
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=0.0:a=1.0",
+          "value": 1.5965073240831211
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=0.0:a=2.0",
+          "value": 1.6327393969289998
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=0.0:a=4.0",
+          "value": 1.6915052064065776
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=2.0:a=0.5",
+          "value": 1.5991820337095723
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=2.0:a=1.0",
+          "value": 1.6350588662380283
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=2.0:a=2.0",
+          "value": 1.6981655127139832
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=2.0:a=4.0",
+          "value": 1.7724075890108928
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=4.0:a=0.5",
+          "value": 1.617071987665133
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=4.0:a=1.0",
+          "value": 1.6715430769931936
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=4.0:a=2.0",
+          "value": 1.7451707469090842
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=4.0:a=4.0",
+          "value": 1.8196755943171607
+        },
+        {
+          "family": "Pade",
+          "name": "anomalous[2/1]",
+          "value": 1.570211318385861
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[2/1]:b=0.0",
+          "value": 1.566127324471588
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[2/1]:b=1.0",
+          "value": 1.5671498978989624
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[2/1]:b=2.0",
+          "value": 1.5677670333361609
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[2/1]:b=4.0",
+          "value": 1.568472391652327
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[2/1]:b=8.0",
+          "value": 1.5691106972311548
+        },
+        {
+          "family": "Pade",
+          "name": "anomalous[1/2]",
+          "value": 3.9405416771584654
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=0.0:a=0.5",
+          "value": 1.5794161241681801
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=0.0:a=1.0",
+          "value": 1.5640311541923528
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=0.0:a=2.0",
+          "value": 1.5586729443436316
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=0.0:a=4.0",
+          "value": 1.5542124597299278
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=2.0:a=0.5",
+          "value": 1.5674298789441492
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=2.0:a=1.0",
+          "value": 1.5586885534877783
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=2.0:a=2.0",
+          "value": 1.5525969057954703
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=2.0:a=4.0",
+          "value": 1.5435424855394286
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=4.0:a=0.5",
+          "value": 1.5621450753267387
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=4.0:a=1.0",
+          "value": 1.5550383636786307
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=4.0:a=2.0",
+          "value": 1.5469075133575974
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=4.0:a=4.0",
+          "value": 1.5359657871652068
+        }
+      ],
+      "rejected": [
+        {
+          "name": "PBL:anomalous[1/2]:b=0.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:anomalous[1/2]:b=1.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:anomalous[1/2]:b=2.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:anomalous[1/2]:b=4.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:anomalous[1/2]:b=8.0",
+          "defect": "positive-axis pole"
+        }
+      ],
+      "order": 3,
+      "partial_sums": [
+        1.5915636842483596,
+        1.506889765478799,
+        1.7579946810531326
+      ]
+    },
+    "DeltaX": {
+      "status": "OUT-OF-RANGE",
+      "estimate": 1.872611656236058,
+      "error": null,
+      "uncalibrated_scaled_error": 0.19387737708343336,
+      "base_error": 0.10421267198324058,
+      "badness": 5.139862442613179,
+      "admissible": 42,
+      "family_medians": {
+        "Pade": 1.872611656236058,
+        "PBL": 1.8687412104872885,
+        "CM": 1.8912635873525403
+      },
+      "accepted": [
+        {
+          "family": "Pade",
+          "name": "full[2/1]",
+          "value": 1.8726116562360577
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[2/1]:b=0.0",
+          "value": 1.8631022944009332
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[2/1]:b=1.0",
+          "value": 1.865616825705667
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[2/1]:b=2.0",
+          "value": 1.8670935435164577
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[2/1]:b=4.0",
+          "value": 1.8687412104872876
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[2/1]:b=8.0",
+          "value": 1.870193884642808
+        },
+        {
+          "family": "Pade",
+          "name": "full[1/2]",
+          "value": 1.8786382454692023
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[1/2]:b=0.0",
+          "value": 1.876231733991066
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[1/2]:b=1.0",
+          "value": 1.8753578424840436
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[1/2]:b=2.0",
+          "value": 1.8756284472805262
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[1/2]:b=4.0",
+          "value": 1.8762858061562904
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[1/2]:b=8.0",
+          "value": 1.877067676911728
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=0.0:a=0.5",
+          "value": 1.9816329836930597
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=0.0:a=1.0",
+          "value": 1.9005540343096905
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=0.0:a=2.0",
+          "value": 1.8865760827297855
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=0.0:a=4.0",
+          "value": 1.9061871295660238
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=2.0:a=0.5",
+          "value": 1.921480266169307
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=2.0:a=1.0",
+          "value": 1.8927990633011968
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=2.0:a=2.0",
+          "value": 1.9087059059701024
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=2.0:a=4.0",
+          "value": 1.9359159325520796
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=4.0:a=0.5",
+          "value": 1.902254380990677
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=4.0:a=1.0",
+          "value": 1.900885730190407
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=4.0:a=2.0",
+          "value": 1.9258022120948204
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=4.0:a=4.0",
+          "value": 1.951640255969706
+        },
+        {
+          "family": "Pade",
+          "name": "anomalous[2/1]",
+          "value": 1.872611656236058
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[2/1]:b=0.0",
+          "value": 1.8631022944009388
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[2/1]:b=1.0",
+          "value": 1.8656168257056671
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[2/1]:b=2.0",
+          "value": 1.8670935435164586
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[2/1]:b=4.0",
+          "value": 1.8687412104872885
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[2/1]:b=8.0",
+          "value": 1.870193884642808
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=0.0:a=0.5",
+          "value": 1.9703701941083953
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=0.0:a=1.0",
+          "value": 1.8680778644189222
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=0.0:a=2.0",
+          "value": 1.8125096301444175
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=0.0:a=4.0",
+          "value": 1.768894382889374
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=2.0:a=0.5",
+          "value": 1.8897281114038837
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=2.0:a=1.0",
+          "value": 1.8164287505509467
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=2.0:a=2.0",
+          "value": 1.7631372990515897
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=2.0:a=4.0",
+          "value": 1.7070508290806155
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=4.0:a=0.5",
+          "value": 1.8473274686522825
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=4.0:a=1.0",
+          "value": 1.7843810168758438
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=4.0:a=2.0",
+          "value": 1.7275389785433333
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=4.0:a=4.0",
+          "value": 1.667930448817752
+        }
+      ],
+      "rejected": [
+        {
+          "name": "anomalous[1/2]",
+          "defect": "pole in [0,1]"
+        },
+        {
+          "name": "PBL:anomalous[1/2]:b=0.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:anomalous[1/2]:b=1.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:anomalous[1/2]:b=2.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:anomalous[1/2]:b=4.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:anomalous[1/2]:b=8.0",
+          "defect": "positive-axis pole"
+        }
+      ],
+      "order": 3,
+      "partial_sums": [
+        1.909199125529884,
+        1.6845570969424577,
+        2.8391862227114064
+      ]
+    },
+    "coupling_omega_low": {
+      "status": "OUT-OF-RANGE",
+      "estimate": 6.001649179682655,
+      "error": null,
+      "uncalibrated_scaled_error": 0.6732602758855035,
+      "base_error": 0.3618898364815837,
+      "badness": 51.212512847621255,
+      "admissible": 43,
+      "family_medians": {
+        "Pade": 6.001649179682655,
+        "PBL": 6.001909742057565,
+        "CM": 5.694002197196436
+      },
+      "accepted": [
+        {
+          "family": "Pade",
+          "name": "full[2/1]",
+          "value": 6.001649179682656
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[2/1]:b=0.0",
+          "value": 6.002395602488362
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[2/1]:b=1.0",
+          "value": 6.002159947422525
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[2/1]:b=2.0",
+          "value": 6.002036406747794
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[2/1]:b=4.0",
+          "value": 6.001909742057565
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[2/1]:b=8.0",
+          "value": 6.0018065304913755
+        },
+        {
+          "family": "Pade",
+          "name": "full[1/2]",
+          "value": 6.001649633106221
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=0.0:a=0.5",
+          "value": 5.183994152633831
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=0.0:a=1.0",
+          "value": 5.658566789106912
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=0.0:a=2.0",
+          "value": 5.890355820789466
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=0.0:a=4.0",
+          "value": 5.97459516296545
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=2.0:a=0.5",
+          "value": 5.549840313942128
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=2.0:a=1.0",
+          "value": 5.850412427066894
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=2.0:a=2.0",
+          "value": 5.963799501258951
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=2.0:a=4.0",
+          "value": 5.994613539871196
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=4.0:a=0.5",
+          "value": 5.726733103028703
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=4.0:a=1.0",
+          "value": 5.923342019455606
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=4.0:a=2.0",
+          "value": 5.985120657092395
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=4.0:a=4.0",
+          "value": 5.998741171207463
+        },
+        {
+          "family": "Pade",
+          "name": "anomalous[2/1]",
+          "value": 6.001649179682655
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[2/1]:b=0.0",
+          "value": 6.002395602488374
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[2/1]:b=1.0",
+          "value": 6.002159947422525
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[2/1]:b=2.0",
+          "value": 6.002036406747796
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[2/1]:b=4.0",
+          "value": 6.001909742057566
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[2/1]:b=8.0",
+          "value": 6.001806530491375
+        },
+        {
+          "family": "Pade",
+          "name": "anomalous[1/2]",
+          "value": 5.187578395763891
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[1/2]:b=0.0",
+          "value": 5.40005126505465
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[1/2]:b=1.0",
+          "value": 5.342080747869437
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[1/2]:b=2.0",
+          "value": 5.308220485161412
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[1/2]:b=4.0",
+          "value": 5.270765795940433
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[1/2]:b=8.0",
+          "value": 5.238366697620351
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=0.0:a=0.5",
+          "value": 5.161468573464503
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=0.0:a=1.0",
+          "value": 5.593614449325376
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=0.0:a=2.0",
+          "value": 5.742222915618731
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=0.0:a=4.0",
+          "value": 5.70000966961215
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=2.0:a=0.5",
+          "value": 5.4863360044112826
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=2.0:a=1.0",
+          "value": 5.697671801566394
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=2.0:a=2.0",
+          "value": 5.672662287421924
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=2.0:a=4.0",
+          "value": 5.5368833329282685
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=4.0:a=0.5",
+          "value": 5.616879278351914
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=4.0:a=1.0",
+          "value": 5.690332592826479
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=4.0:a=2.0",
+          "value": 5.588594189989421
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=4.0:a=4.0",
+          "value": 5.431321556903555
+        }
+      ],
+      "rejected": [
+        {
+          "name": "PBL:full[1/2]:b=0.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:full[1/2]:b=1.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:full[1/2]:b=2.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:full[1/2]:b=4.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:full[1/2]:b=8.0",
+          "defect": "positive-axis pole"
+        }
+      ],
+      "order": 3,
+      "partial_sums": [
+        6.0,
+        6.086107815368683,
+        1.6763102145194144
+      ]
+    },
+    "coupling_omega_high": {
+      "status": "OUT-OF-RANGE",
+      "estimate": 6.898148057341453,
+      "error": null,
+      "uncalibrated_scaled_error": 1.1202771291049891,
+      "base_error": 0.6021696535305594,
+      "badness": 3.6574662954737187,
+      "admissible": 37,
+      "family_medians": {
+        "Pade": 6.998589243758663,
+        "PBL": 6.898148057341453,
+        "CM": 6.763132115573609
+      },
+      "accepted": [
+        {
+          "family": "Pade",
+          "name": "full[2/1]",
+          "value": 6.998589243758662
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[2/1]:b=0.0",
+          "value": 6.828869716132439
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[2/1]:b=1.0",
+          "value": 6.872232486972523
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[2/1]:b=2.0",
+          "value": 6.898148057341452
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[2/1]:b=4.0",
+          "value": 6.927509574236526
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[2/1]:b=8.0",
+          "value": 6.95382421075946
+        },
+        {
+          "family": "Pade",
+          "name": "full[1/2]",
+          "value": 7.0624579156020415
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=0.0:a=0.5",
+          "value": 7.80640829308049
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=0.0:a=1.0",
+          "value": 6.956858453615754
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=0.0:a=2.0",
+          "value": 6.764079152036315
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=0.0:a=4.0",
+          "value": 6.789329831119725
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=2.0:a=0.5",
+          "value": 7.163497348075413
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=2.0:a=1.0",
+          "value": 6.798583275726256
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=2.0:a=2.0",
+          "value": 6.762185079110903
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=2.0:a=4.0",
+          "value": 6.709494155370092
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=4.0:a=0.5",
+          "value": 6.929870690037754
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=4.0:a=1.0",
+          "value": 6.76817817450366
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=4.0:a=2.0",
+          "value": 6.729377673146576
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=4.0:a=4.0",
+          "value": 6.616236962264172
+        },
+        {
+          "family": "Pade",
+          "name": "anomalous[2/1]",
+          "value": 6.998589243758663
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[2/1]:b=0.0",
+          "value": 6.82886971613245
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[2/1]:b=1.0",
+          "value": 6.872232486972523
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[2/1]:b=2.0",
+          "value": 6.898148057341455
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[2/1]:b=4.0",
+          "value": 6.927509574236527
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[2/1]:b=8.0",
+          "value": 6.953824210759459
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=0.0:a=0.5",
+          "value": 7.783882713911161
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=0.0:a=1.0",
+          "value": 6.891906113834218
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=0.0:a=2.0",
+          "value": 6.615946246865579
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=0.0:a=4.0",
+          "value": 6.514744337766427
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=2.0:a=0.5",
+          "value": 7.099993038544566
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=2.0:a=1.0",
+          "value": 6.645842650225756
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=2.0:a=2.0",
+          "value": 6.471047865273878
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=2.0:a=4.0",
+          "value": 6.251763948427164
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=4.0:a=0.5",
+          "value": 6.820016865360967
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=4.0:a=1.0",
+          "value": 6.5351687478745335
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=4.0:a=2.0",
+          "value": 6.3328512060436015
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=4.0:a=4.0",
+          "value": 6.048817347960265
+        }
+      ],
+      "rejected": [
+        {
+          "name": "PBL:full[1/2]:b=0.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:full[1/2]:b=1.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:full[1/2]:b=2.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:full[1/2]:b=4.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:full[1/2]:b=8.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "anomalous[1/2]",
+          "defect": "pole in [0,1]"
+        },
+        {
+          "name": "PBL:anomalous[1/2]:b=0.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:anomalous[1/2]:b=1.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:anomalous[1/2]:b=2.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:anomalous[1/2]:b=4.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:anomalous[1/2]:b=8.0",
+          "defect": "positive-axis pole"
+        }
+      ],
+      "order": 3,
+      "partial_sums": [
+        7.779197254375612,
+        4.143541754950381,
+        17.44082920605183
+      ]
+    }
+  },
+  "4": {
+    "omega_low": {
+      "status": "OUT-OF-RANGE",
+      "estimate": 0.42038971062046276,
+      "error": null,
+      "uncalibrated_scaled_error": 0.4708202110958524,
+      "base_error": 0.25320016571723414,
+      "badness": 51.212512847621255,
+      "admissible": 24,
+      "family_medians": {
+        "Pade": 0.42038971062046276,
+        "PBL": 0.39785600762209783,
+        "CM": 0.6316731398268328
+      },
+      "accepted": [
+        {
+          "family": "Pade",
+          "name": "full[3/1]",
+          "value": 0.2586622727983833
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[3/1]:b=0.0",
+          "value": 0.11255217383570967
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[3/1]:b=1.0",
+          "value": 0.14295043272838903
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[3/1]:b=2.0",
+          "value": 0.16297580065671424
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[3/1]:b=4.0",
+          "value": 0.18766370254943127
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[3/1]:b=8.0",
+          "value": 0.21189259949859585
+        },
+        {
+          "family": "Pade",
+          "name": "full[2/2]",
+          "value": 0.5821171484425423
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[2/2]:b=0.0",
+          "value": 0.6196984950203949
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[2/2]:b=1.0",
+          "value": 0.6025049764816364
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[2/2]:b=2.0",
+          "value": 0.5945699013442918
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[2/2]:b=4.0",
+          "value": 0.5877873309980495
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[2/2]:b=8.0",
+          "value": 0.5838194157455998
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=0.0:a=0.5",
+          "value": 0.6837723384096557
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=0.0:a=1.0",
+          "value": 0.4595107886936238
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=0.0:a=2.0",
+          "value": 0.6276159020705507
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=0.0:a=4.0",
+          "value": 0.7210915787910108
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=2.0:a=0.5",
+          "value": 0.5112789139114513
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=2.0:a=1.0",
+          "value": 0.5794148780189133
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=2.0:a=2.0",
+          "value": 0.6842990222497698
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=2.0:a=4.0",
+          "value": 0.6357303775831149
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=4.0:a=0.5",
+          "value": 0.5222842040912486
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=4.0:a=1.0",
+          "value": 0.6421750550885017
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=4.0:a=2.0",
+          "value": 0.6604728859074624
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=4.0:a=4.0",
+          "value": 0.5466690221876468
+        }
+      ],
+      "rejected": [
+        {
+          "name": "full[1/3]",
+          "defect": "pole in [0,1]"
+        },
+        {
+          "name": "PBL:full[1/3]:b=0.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:full[1/3]:b=1.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:full[1/3]:b=2.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:full[1/3]:b=4.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:full[1/3]:b=8.0",
+          "defect": "positive-axis pole"
+        }
+      ],
+      "order": 4,
+      "partial_sums": [
+        1.0,
+        1.0861078153686827,
+        -3.3236897854805854,
+        15.768137651191946
+      ]
+    },
+    "omega_high": {
+      "status": "ESTIMATE",
+      "estimate": 1.629335743701881,
+      "error": 1.0384142183972151,
+      "uncalibrated_scaled_error": 1.0384142183972151,
+      "base_error": 0.5584438517822652,
+      "badness": 4.349311934646711,
+      "admissible": 27,
+      "family_medians": {
+        "Pade": 1.629335743701881,
+        "PBL": 1.7856848451780492,
+        "CM": 1.613551688379132
+      },
+      "accepted": [
+        {
+          "family": "Pade",
+          "name": "full[3/1]",
+          "value": 1.629335743701881
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[3/1]:b=0.0",
+          "value": 2.069260556273636
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[3/1]:b=1.0",
+          "value": 1.977698261720112
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[3/1]:b=2.0",
+          "value": 1.9173896780517048
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[3/1]:b=4.0",
+          "value": 1.8430505200153247
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[3/1]:b=8.0",
+          "value": 1.770106012530475
+        },
+        {
+          "family": "Pade",
+          "name": "full[2/2]",
+          "value": 1.7220813962270767
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[2/2]:b=4.0",
+          "value": 1.8512735656048136
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[2/2]:b=8.0",
+          "value": 1.801263677825623
+        },
+        {
+          "family": "Pade",
+          "name": "full[1/3]",
+          "value": 0.2846043608410743
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[1/3]:b=0.0",
+          "value": 1.6227063225489697
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[1/3]:b=1.0",
+          "value": 1.211535683316839
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[1/3]:b=2.0",
+          "value": 1.007358744548751
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[1/3]:b=4.0",
+          "value": 0.7820027637771507
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[1/3]:b=8.0",
+          "value": 0.5834363931523879
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=0.0:a=0.5",
+          "value": 0.7457599183060454
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=0.0:a=1.0",
+          "value": 1.8623957632209283
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=0.0:a=2.0",
+          "value": 1.770884374580335
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=0.0:a=4.0",
+          "value": 1.6135644602740473
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=2.0:a=0.5",
+          "value": 1.5733686425118654
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=2.0:a=1.0",
+          "value": 1.7953600066988151
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=2.0:a=2.0",
+          "value": 1.6135389164842167
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=2.0:a=4.0",
+          "value": 1.431059342053382
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=4.0:a=0.5",
+          "value": 1.7591375860079062
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=4.0:a=1.0",
+          "value": 1.6963909665151002
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=4.0:a=2.0",
+          "value": 1.501713402850356
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=4.0:a=4.0",
+          "value": 1.2680150436504865
+        }
+      ],
+      "rejected": [
+        {
+          "name": "PBL:full[2/2]:b=0.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:full[2/2]:b=1.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:full[2/2]:b=2.0",
+          "defect": "positive-axis pole"
+        }
+      ],
+      "order": 4,
+      "partial_sums": [
+        2.7791972543756116,
+        -0.8564582450496188,
+        12.44082920605183,
+        -45.39322180345166
+      ]
+    },
+    "Ominus": {
+      "status": "OUT-OF-RANGE",
+      "estimate": -1.8258643883186652,
+      "error": null,
+      "uncalibrated_scaled_error": 5.721914177095593,
+      "base_error": 3.0771610557845026,
+      "badness": 24.660831228521545,
+      "admissible": 42,
+      "family_medians": {
+        "Pade": -1.8258643883186652,
+        "PBL": -1.9186646277897887,
+        "CM": 1.0223930063273419
+      },
+      "accepted": [
+        {
+          "family": "Pade",
+          "name": "full[3/1]",
+          "value": -1.8258643883186652
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[3/1]:b=0.0",
+          "value": -2.005069481289172
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[3/1]:b=1.0",
+          "value": -1.9712566073146038
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[3/1]:b=2.0",
+          "value": -1.9481636516155518
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[3/1]:b=4.0",
+          "value": -1.9186646277897905
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[3/1]:b=8.0",
+          "value": -1.8884520386025565
+        },
+        {
+          "family": "Pade",
+          "name": "full[1/3]",
+          "value": 0.7170324310288896
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[1/3]:b=0.0",
+          "value": 1.1819127780338567
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[1/3]:b=1.0",
+          "value": 1.1140726266767655
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[1/3]:b=2.0",
+          "value": 1.0359628338407079
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[1/3]:b=4.0",
+          "value": 0.9396056905418622
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[1/3]:b=8.0",
+          "value": 0.8529588433514664
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=0.0:a=0.5",
+          "value": -0.9073870134889455
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=0.0:a=1.0",
+          "value": 0.10104056114543883
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=0.0:a=2.0",
+          "value": 0.9586875894718276
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=0.0:a=4.0",
+          "value": 1.572544969644374
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=2.0:a=0.5",
+          "value": -0.1924620566331307
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=2.0:a=1.0",
+          "value": 0.7941835429236556
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=2.0:a=2.0",
+          "value": 1.532873099784565
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=2.0:a=4.0",
+          "value": 2.1084160573876867
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=4.0:a=0.5",
+          "value": 0.3159517437500681
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=4.0:a=1.0",
+          "value": 1.2160390197795836
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=4.0:a=2.0",
+          "value": 1.8845833374553993
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=4.0:a=4.0",
+          "value": 2.438259871794142
+        },
+        {
+          "family": "Pade",
+          "name": "anomalous[3/1]",
+          "value": -1.8258643883186654
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[3/1]:b=0.0",
+          "value": -2.0050694812891603
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[3/1]:b=1.0",
+          "value": -1.9712566073146043
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[3/1]:b=2.0",
+          "value": -1.94816365161555
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[3/1]:b=4.0",
+          "value": -1.9186646277897887
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[3/1]:b=8.0",
+          "value": -1.8884520386025567
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=0.0:a=0.5",
+          "value": -0.9141460723511918
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=0.0:a=1.0",
+          "value": 0.0746152715660866
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=0.0:a=2.0",
+          "value": 0.8820258287472966
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=0.0:a=4.0",
+          "value": 1.4012725056219333
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=2.0:a=0.5",
+          "value": -0.21625635791121667
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=2.0:a=1.0",
+          "value": 0.7186890506980332
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=2.0:a=2.0",
+          "value": 1.3548318070229017
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=2.0:a=4.0",
+          "value": 1.7802606175210391
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=4.0:a=0.5",
+          "value": 0.26835469468650963
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=4.0:a=1.0",
+          "value": 1.086098423182856
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=4.0:a=2.0",
+          "value": 1.6174684089803837
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=4.0:a=4.0",
+          "value": 2.000067980246784
+        }
+      ],
+      "rejected": [
+        {
+          "name": "full[2/2]",
+          "defect": "pole in [0,1]"
+        },
+        {
+          "name": "PBL:full[2/2]:b=0.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:full[2/2]:b=1.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:full[2/2]:b=2.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:full[2/2]:b=4.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:full[2/2]:b=8.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "anomalous[2/2]",
+          "defect": "pole in [0,1]"
+        },
+        {
+          "name": "PBL:anomalous[2/2]:b=0.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:anomalous[2/2]:b=1.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:anomalous[2/2]:b=2.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:anomalous[2/2]:b=4.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:anomalous[2/2]:b=8.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "anomalous[1/3]",
+          "defect": "pole in [0,1]"
+        },
+        {
+          "name": "PBL:anomalous[1/3]:b=0.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:anomalous[1/3]:b=1.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:anomalous[1/3]:b=2.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:anomalous[1/3]:b=4.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:anomalous[1/3]:b=8.0",
+          "defect": "positive-axis pole"
+        }
+      ],
+      "order": 4,
+      "partial_sums": [
+        1.2389493820858788,
+        1.4985639565333513,
+        -4.90374724838021,
+        1.0237572360819442
+      ]
+    },
+    "Oplus": {
+      "status": "ESTIMATE",
+      "estimate": 4.331020475996565,
+      "error": 0.3209960654859623,
+      "uncalibrated_scaled_error": 0.3209960654859623,
+      "base_error": 0.1726269498636266,
+      "badness": 6.088963731389569,
+      "admissible": 39,
+      "family_medians": {
+        "Pade": 4.371803057905622,
+        "PBL": 4.331020475996565,
+        "CM": 4.199581671795752
+      },
+      "accepted": [
+        {
+          "family": "Pade",
+          "name": "full[3/1]",
+          "value": 4.351635428344898
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[3/1]:b=0.0",
+          "value": 4.319746934406886
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[3/1]:b=1.0",
+          "value": 4.326576062241047
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[3/1]:b=2.0",
+          "value": 4.331020475996564
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[3/1]:b=4.0",
+          "value": 4.336438305105713
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[3/1]:b=8.0",
+          "value": 4.341688373687178
+        },
+        {
+          "family": "Pade",
+          "name": "full[2/2]",
+          "value": 4.7212455368533615
+        },
+        {
+          "family": "Pade",
+          "name": "full[1/3]",
+          "value": 4.371803057905622
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=0.0:a=0.5",
+          "value": 4.525369018028021
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=0.0:a=1.0",
+          "value": 4.304207173597279
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=0.0:a=2.0",
+          "value": 4.243031714991702
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=0.0:a=4.0",
+          "value": 4.199480768329225
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=2.0:a=0.5",
+          "value": 4.363576077043966
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=2.0:a=1.0",
+          "value": 4.251919909304207
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=2.0:a=2.0",
+          "value": 4.19968257526228
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=2.0:a=4.0",
+          "value": 4.145671149236185
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=4.0:a=0.5",
+          "value": 4.297440990302913
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=4.0:a=1.0",
+          "value": 4.2222988017562
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=4.0:a=2.0",
+          "value": 4.16743340937332
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=4.0:a=4.0",
+          "value": 4.113670616447413
+        },
+        {
+          "family": "Pade",
+          "name": "anomalous[3/1]",
+          "value": 4.351635428344898
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[3/1]:b=0.0",
+          "value": 4.319746934406897
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[3/1]:b=1.0",
+          "value": 4.326576062241046
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[3/1]:b=2.0",
+          "value": 4.331020475996567
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[3/1]:b=4.0",
+          "value": 4.336438305105714
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[3/1]:b=8.0",
+          "value": 4.3416883736871785
+        },
+        {
+          "family": "Pade",
+          "name": "anomalous[2/2]",
+          "value": 4.373531766741524
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=0.0:a=0.5",
+          "value": 4.518609959165774
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=0.0:a=1.0",
+          "value": 4.277781884017926
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=0.0:a=2.0",
+          "value": 4.1663699542671715
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=0.0:a=4.0",
+          "value": 4.028208304306784
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=2.0:a=0.5",
+          "value": 4.33978177576588
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=2.0:a=1.0",
+          "value": 4.176425417078584
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=2.0:a=2.0",
+          "value": 4.021641282500616
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=2.0:a=4.0",
+          "value": 3.8175157093695375
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=4.0:a=0.5",
+          "value": 4.249843941239355
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=4.0:a=1.0",
+          "value": 4.0923582051594725
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=4.0:a=2.0",
+          "value": 3.9003184808983047
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=4.0:a=4.0",
+          "value": 3.6754787249000556
+        }
+      ],
+      "rejected": [
+        {
+          "name": "PBL:full[2/2]:b=0.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:full[2/2]:b=1.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:full[2/2]:b=2.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:full[2/2]:b=4.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:full[2/2]:b=8.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:full[1/3]:b=0.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:full[1/3]:b=1.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:full[1/3]:b=2.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:full[1/3]:b=4.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:full[1/3]:b=8.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:anomalous[2/2]:b=0.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:anomalous[2/2]:b=1.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:anomalous[2/2]:b=2.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:anomalous[2/2]:b=4.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:anomalous[2/2]:b=8.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "anomalous[1/3]",
+          "defect": "pole in [0,1]"
+        },
+        {
+          "name": "PBL:anomalous[1/3]:b=0.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:anomalous[1/3]:b=1.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:anomalous[1/3]:b=2.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:anomalous[1/3]:b=4.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:anomalous[1/3]:b=8.0",
+          "defect": "positive-axis pole"
+        }
+      ],
+      "order": 4,
+      "partial_sums": [
+        4.148479364052949,
+        4.507137979517263,
+        3.4047860341178198,
+        10.116967048881763
+      ]
+    },
+    "DeltaPhi": {
+      "status": "ESTIMATE",
+      "estimate": 1.5641849961906027,
+      "error": 0.06800258893993717,
+      "uncalibrated_scaled_error": 0.06800258893993717,
+      "base_error": 0.03657078940752534,
+      "badness": 3.8356624068051217,
+      "admissible": 55,
+      "family_medians": {
+        "Pade": 1.5588174838449445,
+        "PBL": 1.56448972025639,
+        "CM": 1.5641849961906027
+      },
+      "accepted": [
+        {
+          "family": "Pade",
+          "name": "full[3/1]",
+          "value": 1.5588174838449445
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[3/1]:b=0.0",
+          "value": 1.5674397607439001
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[3/1]:b=1.0",
+          "value": 1.5656642431860153
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[3/1]:b=2.0",
+          "value": 1.5644897202563892
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[3/1]:b=4.0",
+          "value": 1.563036035178083
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[3/1]:b=8.0",
+          "value": 1.5616029247500323
+        },
+        {
+          "family": "Pade",
+          "name": "full[2/2]",
+          "value": 1.5582602970490833
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[2/2]:b=0.0",
+          "value": 1.567426626175696
+        },
+        {
+          "family": "Pade",
+          "name": "full[1/3]",
+          "value": 1.575053874583878
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[1/3]:b=0.0",
+          "value": 1.6117328026687767
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[1/3]:b=1.0",
+          "value": 1.5940272794758759
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[1/3]:b=2.0",
+          "value": 1.5882780798542244
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[1/3]:b=4.0",
+          "value": 1.583497047441349
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[1/3]:b=8.0",
+          "value": 1.5800515759869045
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=0.0:a=0.5",
+          "value": 1.5532442043345551
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=0.0:a=1.0",
+          "value": 1.5784193092202614
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=0.0:a=2.0",
+          "value": 1.6006289123252768
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=0.0:a=4.0",
+          "value": 1.6438225926801393
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=2.0:a=0.5",
+          "value": 1.5732169997112937
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=2.0:a=1.0",
+          "value": 1.6005131822640122
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=2.0:a=2.0",
+          "value": 1.646706891135852
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=2.0:a=4.0",
+          "value": 1.7148075601759003
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=4.0:a=0.5",
+          "value": 1.5869618524823996
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=4.0:a=1.0",
+          "value": 1.6249626187365103
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=4.0:a=2.0",
+          "value": 1.687083233593744
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=4.0:a=4.0",
+          "value": 1.7634013516620013
+        },
+        {
+          "family": "Pade",
+          "name": "anomalous[3/1]",
+          "value": 1.5588174838449445
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[3/1]:b=0.0",
+          "value": 1.567439760743906
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[3/1]:b=1.0",
+          "value": 1.5656642431860155
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[3/1]:b=2.0",
+          "value": 1.56448972025639
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[3/1]:b=4.0",
+          "value": 1.5630360351780832
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[3/1]:b=8.0",
+          "value": 1.5616029247500323
+        },
+        {
+          "family": "Pade",
+          "name": "anomalous[2/2]",
+          "value": 1.5616013580485857
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[2/2]:b=1.0",
+          "value": 1.5657733933543325
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[2/2]:b=2.0",
+          "value": 1.5649167862204956
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[2/2]:b=4.0",
+          "value": 1.563989333548846
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[2/2]:b=8.0",
+          "value": 1.5631459551375797
+        },
+        {
+          "family": "Pade",
+          "name": "anomalous[1/3]",
+          "value": 1.5145913970903684
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[1/3]:b=0.0",
+          "value": 1.5509222750398646
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[1/3]:b=1.0",
+          "value": 1.542765542268446
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[1/3]:b=2.0",
+          "value": 1.5376040542617568
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[1/3]:b=4.0",
+          "value": 1.5313348088816034
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[1/3]:b=8.0",
+          "value": 1.5252913302601614
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=0.0:a=0.5",
+          "value": 1.5498646749034322
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=0.0:a=1.0",
+          "value": 1.565206664430585
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=0.0:a=2.0",
+          "value": 1.5622980319630115
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=0.0:a=4.0",
+          "value": 1.5581863606689186
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=2.0:a=0.5",
+          "value": 1.5613198490722504
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=2.0:a=1.0",
+          "value": 1.5627659361512007
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=2.0:a=2.0",
+          "value": 1.5576862447550204
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=2.0:a=4.0",
+          "value": 1.5507298402425764
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=4.0:a=0.5",
+          "value": 1.5631633279506203
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=4.0:a=1.0",
+          "value": 1.559992320438146
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=4.0:a=2.0",
+          "value": 1.5535257693562365
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=4.0:a=4.0",
+          "value": 1.544305405888322
+        }
+      ],
+      "rejected": [
+        {
+          "name": "PBL:full[2/2]:b=1.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:full[2/2]:b=2.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:full[2/2]:b=4.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:full[2/2]:b=8.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:anomalous[2/2]:b=0.0",
+          "defect": "positive-axis pole"
+        }
+      ],
+      "order": 4,
+      "partial_sums": [
+        1.5915636842483596,
+        1.506889765478799,
+        1.7579946810531326,
+        0.7948409962206869
+      ]
+    },
+    "DeltaX": {
+      "status": "ESTIMATE",
+      "estimate": 1.940517162266043,
+      "error": 0.22157375749212083,
+      "uncalibrated_scaled_error": 0.22157375749212083,
+      "base_error": 0.11915909893718124,
+      "badness": 5.139862442613179,
+      "admissible": 50,
+      "family_medians": {
+        "Pade": 1.948580716449701,
+        "PBL": 1.940517162266043,
+        "CM": 1.9008987227833538
+      },
+      "accepted": [
+        {
+          "family": "Pade",
+          "name": "full[3/1]",
+          "value": 1.9519865130181382
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[3/1]:b=0.0",
+          "value": 1.9929764459632606
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[3/1]:b=1.0",
+          "value": 1.9846375613839764
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[3/1]:b=2.0",
+          "value": 1.9790947730141277
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[3/1]:b=4.0",
+          "value": 1.9722030639540011
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[3/1]:b=8.0",
+          "value": 1.965372620460657
+        },
+        {
+          "family": "Pade",
+          "name": "full[2/2]",
+          "value": 1.9157014590823784
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[2/2]:b=0.0",
+          "value": 1.90825216958631
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[2/2]:b=1.0",
+          "value": 1.9116833265767204
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[2/2]:b=2.0",
+          "value": 1.913354774966717
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[2/2]:b=4.0",
+          "value": 1.914821707204748
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[2/2]:b=8.0",
+          "value": 1.9156617040714292
+        },
+        {
+          "family": "Pade",
+          "name": "full[1/3]",
+          "value": 1.9451749198812638
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=0.0:a=0.5",
+          "value": 1.913955928110175
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=0.0:a=1.0",
+          "value": 1.9333345125754333
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=0.0:a=2.0",
+          "value": 1.8996564023027402
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=0.0:a=4.0",
+          "value": 1.893495423299012
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=2.0:a=0.5",
+          "value": 1.9311039514063144
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=2.0:a=1.0",
+          "value": 1.9099798814326316
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=2.0:a=2.0",
+          "value": 1.8986340096238024
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=2.0:a=4.0",
+          "value": 1.9161447469471042
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=4.0:a=0.5",
+          "value": 1.9234409253474396
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=4.0:a=1.0",
+          "value": 1.9021410432639672
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=4.0:a=2.0",
+          "value": 1.9082208647463088
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=4.0:a=4.0",
+          "value": 1.9327710655406931
+        },
+        {
+          "family": "Pade",
+          "name": "anomalous[3/1]",
+          "value": 1.9519865130181382
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[3/1]:b=0.0",
+          "value": 1.9929764459632662
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[3/1]:b=1.0",
+          "value": 1.9846375613839764
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[3/1]:b=2.0",
+          "value": 1.979094773014129
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[3/1]:b=4.0",
+          "value": 1.9722030639540018
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[3/1]:b=8.0",
+          "value": 1.965372620460657
+        },
+        {
+          "family": "Pade",
+          "name": "anomalous[2/2]",
+          "value": 1.987630567606223
+        },
+        {
+          "family": "Pade",
+          "name": "anomalous[1/3]",
+          "value": 1.5749862264973988
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[1/3]:b=0.0",
+          "value": 1.802458956652411
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[1/3]:b=1.0",
+          "value": 1.7444037133333887
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[1/3]:b=2.0",
+          "value": 1.7117400952291277
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[1/3]:b=4.0",
+          "value": 1.6736736455769798
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[1/3]:b=8.0",
+          "value": 1.6377017287111038
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=0.0:a=0.5",
+          "value": 1.9105763986790518
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=0.0:a=1.0",
+          "value": 1.920121867785757
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=0.0:a=2.0",
+          "value": 1.8613255219404747
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=0.0:a=4.0",
+          "value": 1.8078591912877917
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=2.0:a=0.5",
+          "value": 1.9192068007672713
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=2.0:a=1.0",
+          "value": 1.8722326353198204
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=2.0:a=2.0",
+          "value": 1.8096133632429705
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=2.0:a=4.0",
+          "value": 1.7520670270137804
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=4.0:a=0.5",
+          "value": 1.89964240081566
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=4.0:a=1.0",
+          "value": 1.837170744965603
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=4.0:a=2.0",
+          "value": 1.774663400508801
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=4.0:a=4.0",
+          "value": 1.713675119767014
+        }
+      ],
+      "rejected": [
+        {
+          "name": "PBL:full[1/3]:b=0.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:full[1/3]:b=1.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:full[1/3]:b=2.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:full[1/3]:b=4.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:full[1/3]:b=8.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:anomalous[2/2]:b=0.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:anomalous[2/2]:b=1.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:anomalous[2/2]:b=2.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:anomalous[2/2]:b=4.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:anomalous[2/2]:b=8.0",
+          "defect": "positive-axis pole"
+        }
+      ],
+      "order": 4,
+      "partial_sums": [
+        1.909199125529884,
+        1.6845570969424577,
+        2.8391862227114064,
+        -0.9913072219428247
+      ]
+    },
+    "coupling_omega_low": {
+      "status": "OUT-OF-RANGE",
+      "estimate": 5.373946498952097,
+      "error": null,
+      "uncalibrated_scaled_error": 1.1671995071955763,
+      "base_error": 0.6277026807305583,
+      "badness": 51.212512847621255,
+      "admissible": 54,
+      "family_medians": {
+        "Pade": 5.340151925606913,
+        "PBL": 5.373946498952097,
+        "CM": 5.657691128075999
+      },
+      "accepted": [
+        {
+          "family": "Pade",
+          "name": "full[3/1]",
+          "value": 5.258662272798383
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[3/1]:b=0.0",
+          "value": 5.112552173835699
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[3/1]:b=1.0",
+          "value": 5.142950432728389
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[3/1]:b=2.0",
+          "value": 5.162975800656712
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[3/1]:b=4.0",
+          "value": 5.18766370254943
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[3/1]:b=8.0",
+          "value": 5.211892599498596
+        },
+        {
+          "family": "Pade",
+          "name": "full[2/2]",
+          "value": 6.000035100002266
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[2/2]:b=0.0",
+          "value": 6.0001296583429635
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[2/2]:b=1.0",
+          "value": 6.000086742410554
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[2/2]:b=2.0",
+          "value": 6.000069796917216
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[2/2]:b=4.0",
+          "value": 6.000055784897393
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[2/2]:b=8.0",
+          "value": 6.000046460444389
+        },
+        {
+          "family": "Pade",
+          "name": "full[1/3]",
+          "value": 5.340151925606913
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[1/3]:b=0.0",
+          "value": 5.481777142426948
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[1/3]:b=1.0",
+          "value": 5.4040595286650746
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[1/3]:b=2.0",
+          "value": 5.373946498952097
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[1/3]:b=4.0",
+          "value": 5.351407580887548
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[1/3]:b=8.0",
+          "value": 5.3404380839712555
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=0.0:a=0.5",
+          "value": 5.6905313972719025
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=0.0:a=1.0",
+          "value": 5.485936078272976
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=0.0:a=2.0",
+          "value": 5.70427766279508
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=0.0:a=4.0",
+          "value": 5.892364042813451
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=2.0:a=0.5",
+          "value": 5.535073215189538
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=2.0:a=1.0",
+          "value": 5.654909370244537
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=2.0:a=2.0",
+          "value": 5.8623403150114335
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=2.0:a=4.0",
+          "value": 5.963885817449762
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=4.0:a=0.5",
+          "value": 5.569881253154808
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=4.0:a=1.0",
+          "value": 5.77211565168523
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=4.0:a=2.0",
+          "value": 5.927587814382479
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=4.0:a=4.0",
+          "value": 5.984860913735005
+        },
+        {
+          "family": "Pade",
+          "name": "anomalous[3/1]",
+          "value": 5.258662272798383
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[3/1]:b=0.0",
+          "value": 5.112552173835709
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[3/1]:b=1.0",
+          "value": 5.142950432728389
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[3/1]:b=2.0",
+          "value": 5.162975800656715
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[3/1]:b=4.0",
+          "value": 5.187663702549432
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[3/1]:b=8.0",
+          "value": 5.211892599498595
+        },
+        {
+          "family": "Pade",
+          "name": "anomalous[2/2]",
+          "value": 5.582117148442542
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[2/2]:b=0.0",
+          "value": 5.619698495020395
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[2/2]:b=1.0",
+          "value": 5.602504976481637
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[2/2]:b=2.0",
+          "value": 5.5945699013442916
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[2/2]:b=4.0",
+          "value": 5.587787330998049
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[2/2]:b=8.0",
+          "value": 5.5838194157456
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=0.0:a=0.5",
+          "value": 5.683772338409655
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=0.0:a=1.0",
+          "value": 5.459510788693624
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=0.0:a=2.0",
+          "value": 5.62761590207055
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=0.0:a=4.0",
+          "value": 5.721091578791011
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=2.0:a=0.5",
+          "value": 5.511278913911451
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=2.0:a=1.0",
+          "value": 5.5794148780189134
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=2.0:a=2.0",
+          "value": 5.684299022249769
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=2.0:a=4.0",
+          "value": 5.635730377583115
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=4.0:a=0.5",
+          "value": 5.522284204091249
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=4.0:a=1.0",
+          "value": 5.642175055088502
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=4.0:a=2.0",
+          "value": 5.6604728859074624
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=4.0:a=4.0",
+          "value": 5.546669022187647
+        }
+      ],
+      "rejected": [
+        {
+          "name": "anomalous[1/3]",
+          "defect": "pole in [0,1]"
+        },
+        {
+          "name": "PBL:anomalous[1/3]:b=0.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:anomalous[1/3]:b=1.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:anomalous[1/3]:b=2.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:anomalous[1/3]:b=4.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:anomalous[1/3]:b=8.0",
+          "defect": "positive-axis pole"
+        }
+      ],
+      "order": 4,
+      "partial_sums": [
+        6.0,
+        6.086107815368683,
+        1.6763102145194144,
+        20.768137651191946
+      ]
+    },
+    "coupling_omega_high": {
+      "status": "ESTIMATE",
+      "estimate": 6.759176183963968,
+      "error": 0.8271082526505975,
+      "uncalibrated_scaled_error": 0.8271082526505975,
+      "base_error": 0.44480661981307223,
+      "badness": 4.349311934646711,
+      "admissible": 52,
+      "family_medians": {
+        "Pade": 6.629335743701882,
+        "PBL": 6.837010383660688,
+        "CM": 6.759176183963968
+      },
+      "accepted": [
+        {
+          "family": "Pade",
+          "name": "full[3/1]",
+          "value": 6.629335743701882
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[3/1]:b=0.0",
+          "value": 7.069260556273624
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[3/1]:b=1.0",
+          "value": 6.977698261720112
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[3/1]:b=2.0",
+          "value": 6.917389678051702
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[3/1]:b=4.0",
+          "value": 6.843050520015323
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[3/1]:b=8.0",
+          "value": 6.770106012530475
+        },
+        {
+          "family": "Pade",
+          "name": "full[2/2]",
+          "value": 6.789097286052076
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[2/2]:b=4.0",
+          "value": 6.86141032508706
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[2/2]:b=8.0",
+          "value": 6.830970247306053
+        },
+        {
+          "family": "Pade",
+          "name": "full[1/3]",
+          "value": 6.543429719215487
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[1/3]:b=2.0",
+          "value": 6.91824519358768
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[1/3]:b=4.0",
+          "value": 6.814408119614972
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[1/3]:b=8.0",
+          "value": 6.720006737083839
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=0.0:a=0.5",
+          "value": 5.752518977168291
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=0.0:a=1.0",
+          "value": 6.888821052800282
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=0.0:a=2.0",
+          "value": 6.8475461353048654
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=0.0:a=4.0",
+          "value": 6.7848369242964885
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=2.0:a=0.5",
+          "value": 6.597162943789952
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=2.0:a=1.0",
+          "value": 6.870854498924439
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=2.0:a=2.0",
+          "value": 6.791580209245881
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=2.0:a=4.0",
+          "value": 6.759214781920029
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=4.0:a=0.5",
+          "value": 6.806734635071465
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=4.0:a=1.0",
+          "value": 6.826331563111827
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=4.0:a=2.0",
+          "value": 6.768828331325372
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=4.0:a=4.0",
+          "value": 6.706206935197844
+        },
+        {
+          "family": "Pade",
+          "name": "anomalous[3/1]",
+          "value": 6.629335743701881
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[3/1]:b=0.0",
+          "value": 7.069260556273636
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[3/1]:b=1.0",
+          "value": 6.977698261720112
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[3/1]:b=2.0",
+          "value": 6.917389678051705
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[3/1]:b=4.0",
+          "value": 6.843050520015325
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[3/1]:b=8.0",
+          "value": 6.770106012530475
+        },
+        {
+          "family": "Pade",
+          "name": "anomalous[2/2]",
+          "value": 6.722081396227077
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[2/2]:b=4.0",
+          "value": 6.851273565604814
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[2/2]:b=8.0",
+          "value": 6.801263677825623
+        },
+        {
+          "family": "Pade",
+          "name": "anomalous[1/3]",
+          "value": 5.284604360841074
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[1/3]:b=0.0",
+          "value": 6.62270632254897
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[1/3]:b=1.0",
+          "value": 6.211535683316839
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[1/3]:b=2.0",
+          "value": 6.0073587445487515
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[1/3]:b=4.0",
+          "value": 5.78200276377715
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[1/3]:b=8.0",
+          "value": 5.583436393152388
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=0.0:a=0.5",
+          "value": 5.745759918306045
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=0.0:a=1.0",
+          "value": 6.8623957632209285
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=0.0:a=2.0",
+          "value": 6.770884374580335
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=0.0:a=4.0",
+          "value": 6.6135644602740475
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=2.0:a=0.5",
+          "value": 6.573368642511865
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=2.0:a=1.0",
+          "value": 6.795360006698815
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=2.0:a=2.0",
+          "value": 6.613538916484217
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=2.0:a=4.0",
+          "value": 6.431059342053382
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=4.0:a=0.5",
+          "value": 6.759137586007906
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=4.0:a=1.0",
+          "value": 6.6963909665151
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=4.0:a=2.0",
+          "value": 6.501713402850356
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=4.0:a=4.0",
+          "value": 6.268015043650486
+        }
+      ],
+      "rejected": [
+        {
+          "name": "PBL:full[2/2]:b=0.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:full[2/2]:b=1.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:full[2/2]:b=2.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:full[1/3]:b=0.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:full[1/3]:b=1.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:anomalous[2/2]:b=0.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:anomalous[2/2]:b=1.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:anomalous[2/2]:b=2.0",
+          "defect": "positive-axis pole"
+        }
+      ],
+      "order": 4,
+      "partial_sums": [
+        7.779197254375612,
+        4.143541754950381,
+        17.44082920605183,
+        -40.39322180345166
+      ]
+    }
+  },
+  "5": {
+    "omega_low": {
+      "status": "OUT-OF-RANGE",
+      "estimate": 0.44306634396136796,
+      "error": null,
+      "uncalibrated_scaled_error": 1.2107191392782444,
+      "base_error": 0.32596490084790863,
+      "badness": 51.212512847621255,
+      "admissible": 18,
+      "family_medians": {
+        "Pade": 0.33107646837175553,
+        "PBL": 0.44306634396136796,
+        "CM": 0.4942325965718246
+      },
+      "accepted": [
+        {
+          "family": "Pade",
+          "name": "full[2/3]",
+          "value": 0.33107646837175553
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[2/3]:b=0.0",
+          "value": 0.5073537869920183
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[2/3]:b=1.0",
+          "value": 0.4674974268002186
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[2/3]:b=2.0",
+          "value": 0.44306634396136796
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[2/3]:b=4.0",
+          "value": 0.4139507532974792
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[2/3]:b=8.0",
+          "value": 0.38577281267146507
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=0.0:a=0.5",
+          "value": -1.2505087834053925
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=0.0:a=1.0",
+          "value": 0.13904536936423917
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=0.0:a=2.0",
+          "value": 0.47307674798100274
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=0.0:a=4.0",
+          "value": 0.6661983948197125
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=2.0:a=0.5",
+          "value": -0.2573664431538111
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=2.0:a=1.0",
+          "value": 0.3891735698561105
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=2.0:a=2.0",
+          "value": 0.6154206780522482
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=2.0:a=4.0",
+          "value": 0.6724893976206547
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=4.0:a=0.5",
+          "value": 0.11982434302872733
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=4.0:a=1.0",
+          "value": 0.5153884451626465
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=4.0:a=2.0",
+          "value": 0.6553391291769562
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=4.0:a=4.0",
+          "value": 0.6199813173746547
+        }
+      ],
+      "rejected": [
+        {
+          "name": "full[3/2]",
+          "defect": "pole in [0,1]"
+        },
+        {
+          "name": "PBL:full[3/2]:b=0.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:full[3/2]:b=1.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:full[3/2]:b=2.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:full[3/2]:b=4.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:full[3/2]:b=8.0",
+          "defect": "positive-axis pole"
+        }
+      ],
+      "order": 5,
+      "partial_sums": [
+        1.0,
+        1.0861078153686827,
+        -3.3236897854805854,
+        15.768137651191946,
+        -112.10449450572912
+      ]
+    },
+    "omega_high": {
+      "status": "ESTIMATE",
+      "estimate": 1.74180668390283,
+      "error": 0.8932489060618335,
+      "uncalibrated_scaled_error": 0.8932489060618335,
+      "base_error": 0.2404916067243511,
+      "badness": 4.637008246461554,
+      "admissible": 21,
+      "family_medians": {
+        "Pade": 1.9233862240303812,
+        "PBL": 1.6892430374206207,
+        "CM": 1.74180668390283
+      },
+      "accepted": [
+        {
+          "family": "Pade",
+          "name": "full[3/2]",
+          "value": 1.8551730393654549
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[3/2]:b=0.0",
+          "value": 1.8768338353834129
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[3/2]:b=1.0",
+          "value": 1.8850307576811183
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[3/2]:b=2.0",
+          "value": 1.898741354050222
+        },
+        {
+          "family": "Pade",
+          "name": "full[2/3]",
+          "value": 1.9915994086953077
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[2/3]:b=1.0",
+          "value": 1.1690367061961042
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[2/3]:b=2.0",
+          "value": 1.3796243706582538
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[2/3]:b=4.0",
+          "value": 1.544727760431117
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[2/3]:b=8.0",
+          "value": 1.6892430374206207
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=0.0:a=0.5",
+          "value": 2.5897299073504216
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=0.0:a=1.0",
+          "value": 1.7127596998839314
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=0.0:a=2.0",
+          "value": 1.8357423763830627
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=0.0:a=4.0",
+          "value": 1.7039222642798328
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=2.0:a=0.5",
+          "value": 1.856436403133815
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=2.0:a=1.0",
+          "value": 1.7919093297119368
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=2.0:a=2.0",
+          "value": 1.7207983250768324
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=2.0:a=4.0",
+          "value": 1.5486292833789226
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=4.0:a=0.5",
+          "value": 1.7628150427288278
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=4.0:a=1.0",
+          "value": 1.7707789497099133
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=4.0:a=2.0",
+          "value": 1.6213618594958983
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=4.0:a=4.0",
+          "value": 1.4177581406015198
+        }
+      ],
+      "rejected": [
+        {
+          "name": "PBL:full[3/2]:b=4.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:full[3/2]:b=8.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:full[2/3]:b=0.0",
+          "defect": "positive-axis pole"
+        }
+      ],
+      "order": 5,
+      "partial_sums": [
+        2.7791972543756116,
+        -0.8564582450496188,
+        12.44082920605183,
+        -45.39322180345166,
+        222.7837496538942
+      ]
+    },
+    "Ominus": {
+      "status": "OUT-OF-RANGE",
+      "estimate": 0.36492969051663315,
+      "error": null,
+      "uncalibrated_scaled_error": 8.137183833485624,
+      "base_error": 2.190794078835298,
+      "badness": 24.660831228521545,
+      "admissible": 24,
+      "family_medians": {
+        "CM": 0.36492969051663315
+      },
+      "accepted": [
+        {
+          "family": "CM",
+          "name": "CM:full:b=0.0:a=0.5",
+          "value": -3.845295143719329
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=0.0:a=1.0",
+          "value": -1.1536068214476993
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=0.0:a=2.0",
+          "value": 0.27801440638422537
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=0.0:a=4.0",
+          "value": 1.1576295944221973
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=2.0:a=0.5",
+          "value": -2.038295733918717
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=2.0:a=1.0",
+          "value": -0.08846705182760672
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=2.0:a=2.0",
+          "value": 1.0216159085551335
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=2.0:a=4.0",
+          "value": 1.7461432077446686
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=4.0:a=0.5",
+          "value": -1.030487556979848
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=4.0:a=1.0",
+          "value": 0.5234293666952416
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=4.0:a=2.0",
+          "value": 1.4499818017924135
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=4.0:a=4.0",
+          "value": 2.1020255027765
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=0.0:a=0.5",
+          "value": -3.8474095944361357
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=0.0:a=1.0",
+          "value": -1.1646261541320762
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=0.0:a=2.0",
+          "value": 0.23788127632895328
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=0.0:a=4.0",
+          "value": 1.0505615434756312
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=2.0:a=0.5",
+          "value": -2.0472946047954794
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=2.0:a=1.0",
+          "value": -0.12572160334144655
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=2.0:a=2.0",
+          "value": 0.9136664887989681
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=2.0:a=4.0",
+          "value": 1.5136739766785743
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=4.0:a=0.5",
+          "value": -1.050994603032544
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=4.0:a=1.0",
+          "value": 0.45184497464904094
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=4.0:a=2.0",
+          "value": 1.272750077271036
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=4.0:a=4.0",
+          "value": 1.7687330414112803
+        }
+      ],
+      "rejected": [
+        {
+          "name": "full[3/2]",
+          "defect": "pole in [0,1]"
+        },
+        {
+          "name": "PBL:full[3/2]:b=0.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:full[3/2]:b=1.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:full[3/2]:b=2.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:full[3/2]:b=4.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:full[3/2]:b=8.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "full[2/3]",
+          "defect": "pole in [0,1]"
+        },
+        {
+          "name": "PBL:full[2/3]:b=0.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:full[2/3]:b=1.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:full[2/3]:b=2.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:full[2/3]:b=4.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:full[2/3]:b=8.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "anomalous[3/2]",
+          "defect": "pole in [0,1]"
+        },
+        {
+          "name": "PBL:anomalous[3/2]:b=0.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:anomalous[3/2]:b=1.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:anomalous[3/2]:b=2.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:anomalous[3/2]:b=4.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:anomalous[3/2]:b=8.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "anomalous[2/3]",
+          "defect": "pole in [0,1]"
+        },
+        {
+          "name": "PBL:anomalous[2/3]:b=0.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:anomalous[2/3]:b=1.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:anomalous[2/3]:b=2.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:anomalous[2/3]:b=4.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:anomalous[2/3]:b=8.0",
+          "defect": "positive-axis pole"
+        }
+      ],
+      "order": 5,
+      "partial_sums": [
+        1.2389493820858788,
+        1.4985639565333513,
+        -4.90374724838021,
+        1.0237572360819442,
+        -79.4600880064116
+      ]
+    },
+    "Oplus": {
+      "status": "ESTIMATE",
+      "estimate": 4.550791770708656,
+      "error": 1.0740535212489364,
+      "uncalibrated_scaled_error": 1.0740535212489364,
+      "base_error": 0.2891700793364569,
+      "badness": 6.088963731389569,
+      "admissible": 25,
+      "family_medians": {
+        "Pade": 4.839961850045113,
+        "CM": 4.2616216913721985
+      },
+      "accepted": [
+        {
+          "family": "CM",
+          "name": "CM:full:b=0.0:a=0.5",
+          "value": 4.438469136519623
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=0.0:a=1.0",
+          "value": 4.404962251623149
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=0.0:a=2.0",
+          "value": 4.289723739316628
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=0.0:a=4.0",
+          "value": 4.231053032136764
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=2.0:a=0.5",
+          "value": 4.435116464733793
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=2.0:a=1.0",
+          "value": 4.320088262640571
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=2.0:a=2.0",
+          "value": 4.237656161118433
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=2.0:a=4.0",
+          "value": 4.1799281210441155
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=4.0:a=0.5",
+          "value": 4.385842415014526
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=4.0:a=1.0",
+          "value": 4.2736527734830405
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=4.0:a=2.0",
+          "value": 4.204265792423177
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=4.0:a=4.0",
+          "value": 4.145909693726615
+        },
+        {
+          "family": "Pade",
+          "name": "anomalous[2/3]",
+          "value": 4.839961850045113
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=0.0:a=0.5",
+          "value": 4.436354685802815
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=0.0:a=1.0",
+          "value": 4.393942918938772
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=0.0:a=2.0",
+          "value": 4.249590609261356
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=0.0:a=4.0",
+          "value": 4.123984981190198
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=2.0:a=0.5",
+          "value": 4.426117593857031
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=2.0:a=1.0",
+          "value": 4.28283371112673
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=2.0:a=2.0",
+          "value": 4.129706741362266
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=2.0:a=4.0",
+          "value": 3.94745888997802
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=4.0:a=0.5",
+          "value": 4.36533536896183
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=4.0:a=1.0",
+          "value": 4.202068381436839
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=4.0:a=2.0",
+          "value": 4.027034067901799
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=4.0:a=4.0",
+          "value": 3.8126172323613963
+        }
+      ],
+      "rejected": [
+        {
+          "name": "full[3/2]",
+          "defect": "pole in [0,1]"
+        },
+        {
+          "name": "PBL:full[3/2]:b=0.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:full[3/2]:b=1.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:full[3/2]:b=2.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:full[3/2]:b=4.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:full[3/2]:b=8.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "full[2/3]",
+          "defect": "pole in [0,1]"
+        },
+        {
+          "name": "PBL:full[2/3]:b=0.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:full[2/3]:b=1.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:full[2/3]:b=2.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:full[2/3]:b=4.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:full[2/3]:b=8.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "anomalous[3/2]",
+          "defect": "pole in [0,1]"
+        },
+        {
+          "name": "PBL:anomalous[3/2]:b=0.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:anomalous[3/2]:b=1.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:anomalous[3/2]:b=2.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:anomalous[3/2]:b=4.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:anomalous[3/2]:b=8.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:anomalous[2/3]:b=0.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:anomalous[2/3]:b=1.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:anomalous[2/3]:b=2.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:anomalous[2/3]:b=4.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:anomalous[2/3]:b=8.0",
+          "defect": "positive-axis pole"
+        }
+      ],
+      "order": 5,
+      "partial_sums": [
+        4.148479364052949,
+        4.507137979517263,
+        3.4047860341178198,
+        10.116967048881763,
+        -19.812808835785937
+      ]
+    },
+    "DeltaPhi": {
+      "status": "ESTIMATE",
+      "estimate": 1.576497959383074,
+      "error": 0.09897316313334895,
+      "uncalibrated_scaled_error": 0.09897316313334895,
+      "base_error": 0.026646788888295303,
+      "badness": 5.04824359751564,
+      "admissible": 41,
+      "family_medians": {
+        "Pade": 1.576497959383074,
+        "PBL": 1.5676492271796858,
+        "CM": 1.5773637055494016
+      },
+      "accepted": [
+        {
+          "family": "Pade",
+          "name": "full[3/2]",
+          "value": 1.568094896228245
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[3/2]:b=1.0",
+          "value": 1.5669856256010661
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[3/2]:b=2.0",
+          "value": 1.5672299073236995
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[3/2]:b=4.0",
+          "value": 1.5674476359204257
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[3/2]:b=8.0",
+          "value": 1.5676492271796858
+        },
+        {
+          "family": "Pade",
+          "name": "full[2/3]",
+          "value": 1.5849010225379028
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[2/3]:b=0.0",
+          "value": 1.5737810587398615
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[2/3]:b=1.0",
+          "value": 1.5764641486301818
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[2/3]:b=2.0",
+          "value": 1.5780598184816017
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[2/3]:b=4.0",
+          "value": 1.5798977242949674
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[2/3]:b=8.0",
+          "value": 1.5816218401009
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=0.0:a=0.5",
+          "value": 1.5987775695982254
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=0.0:a=1.0",
+          "value": 1.573668805695181
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=0.0:a=2.0",
+          "value": 1.5849924444768606
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=0.0:a=4.0",
+          "value": 1.6144094445508348
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=2.0:a=0.5",
+          "value": 1.5799597135360326
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=2.0:a=1.0",
+          "value": 1.584110318235911
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=2.0:a=2.0",
+          "value": 1.6150905766523271
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=2.0:a=4.0",
+          "value": 1.6715514060881775
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=4.0:a=0.5",
+          "value": 1.5792671330011514
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=4.0:a=1.0",
+          "value": 1.5990714545810858
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=4.0:a=2.0",
+          "value": 1.6464165437405498
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=4.0:a=4.0",
+          "value": 1.7168218115013718
+        },
+        {
+          "family": "Pade",
+          "name": "anomalous[3/2]",
+          "value": 1.568094896228245
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[3/2]:b=1.0",
+          "value": 1.5669856256010661
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[3/2]:b=2.0",
+          "value": 1.5672299073237006
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[3/2]:b=4.0",
+          "value": 1.5674476359204261
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[3/2]:b=8.0",
+          "value": 1.5676492271796858
+        },
+        {
+          "family": "Pade",
+          "name": "anomalous[2/3]",
+          "value": 1.587728038381902
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=0.0:a=0.5",
+          "value": 1.5977203442398222
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=0.0:a=1.0",
+          "value": 1.5681591393529928
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=0.0:a=2.0",
+          "value": 1.564925879449225
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=0.0:a=4.0",
+          "value": 1.5608754190775516
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=2.0:a=0.5",
+          "value": 1.5754602780976517
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=2.0:a=1.0",
+          "value": 1.5654830424789907
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=2.0:a=2.0",
+          "value": 1.5611158667742442
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=2.0:a=4.0",
+          "value": 1.5553167905551304
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=4.0:a=0.5",
+          "value": 1.5690136099748033
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=4.0:a=1.0",
+          "value": 1.5632792585579856
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=4.0:a=2.0",
+          "value": 1.557800681479861
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=4.0:a=4.0",
+          "value": 1.5501755808187618
+        }
+      ],
+      "rejected": [
+        {
+          "name": "PBL:full[3/2]:b=0.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:anomalous[3/2]:b=0.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:anomalous[2/3]:b=0.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:anomalous[2/3]:b=1.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:anomalous[2/3]:b=2.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:anomalous[2/3]:b=4.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:anomalous[2/3]:b=8.0",
+          "defect": "positive-axis pole"
+        }
+      ],
+      "order": 5,
+      "partial_sums": [
+        1.5915636842483596,
+        1.506889765478799,
+        1.7579946810531326,
+        0.7948409962206869,
+        5.657075419099678
+      ]
+    },
+    "DeltaX": {
+      "status": "ESTIMATE",
+      "estimate": 15.980921101717193,
+      "error": 52.2256167648028,
+      "uncalibrated_scaled_error": 52.2256167648028,
+      "base_error": 14.06083164804705,
+      "badness": 5.477606217046754,
+      "admissible": 25,
+      "family_medians": {
+        "Pade": 30.041752749764242,
+        "CM": 1.9200894536701443
+      },
+      "accepted": [
+        {
+          "family": "CM",
+          "name": "CM:full:b=0.0:a=0.5",
+          "value": 2.195100915478193
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=0.0:a=1.0",
+          "value": 1.9896088149654978
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=0.0:a=2.0",
+          "value": 1.9274247727467737
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=0.0:a=4.0",
+          "value": 1.8965617694345798
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=2.0:a=0.5",
+          "value": 2.0486263997088403
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=2.0:a=1.0",
+          "value": 1.9444109715368636
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=2.0:a=2.0",
+          "value": 1.905723714711597
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=2.0:a=4.0",
+          "value": 1.9047534632184036
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=4.0:a=0.5",
+          "value": 1.9896928298428898
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=4.0:a=1.0",
+          "value": 1.9222985325485837
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=4.0:a=2.0",
+          "value": 1.9035296461194147
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=4.0:a=4.0",
+          "value": 1.9178803747917048
+        },
+        {
+          "family": "Pade",
+          "name": "anomalous[2/3]",
+          "value": 30.041752749764242
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=0.0:a=0.5",
+          "value": 2.19404369011979
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=0.0:a=1.0",
+          "value": 1.9840991486233093
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=0.0:a=2.0",
+          "value": 1.9073582077191378
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=0.0:a=4.0",
+          "value": 1.8430277439612968
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=2.0:a=0.5",
+          "value": 2.0441269642704594
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=2.0:a=1.0",
+          "value": 1.9257836957799432
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=2.0:a=2.0",
+          "value": 1.8517490048335143
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=2.0:a=4.0",
+          "value": 1.7885188476853562
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=4.0:a=0.5",
+          "value": 1.9794393068165417
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=4.0:a=1.0",
+          "value": 1.8865063365254837
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=4.0:a=2.0",
+          "value": 1.8149137838587257
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=4.0:a=4.0",
+          "value": 1.751234144109095
+        }
+      ],
+      "rejected": [
+        {
+          "name": "full[3/2]",
+          "defect": "pole in [0,1]"
+        },
+        {
+          "name": "PBL:full[3/2]:b=0.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:full[3/2]:b=1.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:full[3/2]:b=2.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:full[3/2]:b=4.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:full[3/2]:b=8.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "full[2/3]",
+          "defect": "pole in [0,1]"
+        },
+        {
+          "name": "PBL:full[2/3]:b=0.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:full[2/3]:b=1.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:full[2/3]:b=2.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:full[2/3]:b=4.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:full[2/3]:b=8.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "anomalous[3/2]",
+          "defect": "pole in [0,1]"
+        },
+        {
+          "name": "PBL:anomalous[3/2]:b=0.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:anomalous[3/2]:b=1.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:anomalous[3/2]:b=2.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:anomalous[3/2]:b=4.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:anomalous[3/2]:b=8.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:anomalous[2/3]:b=0.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:anomalous[2/3]:b=1.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:anomalous[2/3]:b=2.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:anomalous[2/3]:b=4.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:anomalous[2/3]:b=8.0",
+          "defect": "positive-axis pole"
+        }
+      ],
+      "order": 5,
+      "partial_sums": [
+        1.909199125529884,
+        1.6845570969424577,
+        2.8391862227114064,
+        -0.9913072219428247,
+        19.990627484852027
+      ]
+    },
+    "coupling_omega_low": {
+      "status": "OUT-OF-RANGE",
+      "estimate": 5.399861782984472,
+      "error": null,
+      "uncalibrated_scaled_error": 1.9741672744977716,
+      "base_error": 0.5315099258053131,
+      "badness": 51.212512847621255,
+      "admissible": 33,
+      "family_medians": {
+        "Pade": 5.331076468371755,
+        "PBL": 5.399861782984472,
+        "CM": 5.51429916159946
+      },
+      "accepted": [
+        {
+          "family": "PBL",
+          "name": "PBL:full[2/3]:b=0.0",
+          "value": 5.264007008182972
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[2/3]:b=1.0",
+          "value": 4.6896757664935524
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[2/3]:b=2.0",
+          "value": 2.824267178307001
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=0.0:a=0.5",
+          "value": 3.7516056673114146
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=0.0:a=1.0",
+          "value": 5.150064702048615
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=0.0:a=2.0",
+          "value": 5.513209878036275
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=0.0:a=4.0",
+          "value": 5.773266445766279
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=2.0:a=0.5",
+          "value": 4.751632427722951
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=2.0:a=1.0",
+          "value": 5.426428121369951
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=2.0:a=2.0",
+          "value": 5.723370097808415
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=2.0:a=4.0",
+          "value": 5.9049586286867495
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=4.0:a=0.5",
+          "value": 5.140331389081424
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=4.0:a=1.0",
+          "value": 5.586972837208847
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=4.0:a=2.0",
+          "value": 5.832570853698334
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=4.0:a=4.0",
+          "value": 5.953273778739875
+        },
+        {
+          "family": "Pade",
+          "name": "anomalous[2/3]",
+          "value": 5.331076468371755
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[2/3]:b=0.0",
+          "value": 5.507353786992018
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[2/3]:b=1.0",
+          "value": 5.467497426800219
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[2/3]:b=2.0",
+          "value": 5.443066343961368
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[2/3]:b=4.0",
+          "value": 5.413950753297479
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[2/3]:b=8.0",
+          "value": 5.3857728126714655
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=0.0:a=0.5",
+          "value": 3.7494912165946075
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=0.0:a=1.0",
+          "value": 5.139045369364239
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=0.0:a=2.0",
+          "value": 5.473076747981002
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=0.0:a=4.0",
+          "value": 5.6661983948197125
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=2.0:a=0.5",
+          "value": 4.742633556846189
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=2.0:a=1.0",
+          "value": 5.38917356985611
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=2.0:a=2.0",
+          "value": 5.615420678052248
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=2.0:a=4.0",
+          "value": 5.672489397620655
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=4.0:a=0.5",
+          "value": 5.119824343028728
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=4.0:a=1.0",
+          "value": 5.515388445162646
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=4.0:a=2.0",
+          "value": 5.655339129176956
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=4.0:a=4.0",
+          "value": 5.619981317374655
+        }
+      ],
+      "rejected": [
+        {
+          "name": "full[3/2]",
+          "defect": "pole in [0,1]"
+        },
+        {
+          "name": "PBL:full[3/2]:b=0.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:full[3/2]:b=1.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:full[3/2]:b=2.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:full[3/2]:b=4.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:full[3/2]:b=8.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "full[2/3]",
+          "defect": "pole in [0,1]"
+        },
+        {
+          "name": "PBL:full[2/3]:b=4.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:full[2/3]:b=8.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "anomalous[3/2]",
+          "defect": "pole in [0,1]"
+        },
+        {
+          "name": "PBL:anomalous[3/2]:b=0.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:anomalous[3/2]:b=1.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:anomalous[3/2]:b=2.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:anomalous[3/2]:b=4.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:anomalous[3/2]:b=8.0",
+          "defect": "positive-axis pole"
+        }
+      ],
+      "order": 5,
+      "partial_sums": [
+        6.0,
+        6.086107815368683,
+        1.6763102145194144,
+        20.768137651191946,
+        -107.10449450572912
+      ]
+    },
+    "coupling_omega_high": {
+      "status": "ESTIMATE",
+      "estimate": 6.857801393646284,
+      "error": 0.6516531587450706,
+      "uncalibrated_scaled_error": 0.6516531587450706,
+      "base_error": 0.17544618763042985,
+      "badness": 4.637008246461554,
+      "admissible": 39,
+      "family_medians": {
+        "Pade": 6.857801393646284,
+        "PBL": 6.876833835383401,
+        "CM": 6.7876157092467295
+      },
+      "accepted": [
+        {
+          "family": "Pade",
+          "name": "full[3/2]",
+          "value": 6.8551730393654555
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[3/2]:b=0.0",
+          "value": 6.876833835383401
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[3/2]:b=1.0",
+          "value": 6.885030757681118
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[3/2]:b=2.0",
+          "value": 6.8987413540502205
+        },
+        {
+          "family": "Pade",
+          "name": "full[2/3]",
+          "value": 6.860429747927111
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:full[2/3]:b=8.0",
+          "value": 6.592928843012052
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=0.0:a=0.5",
+          "value": 7.591844358067229
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=0.0:a=1.0",
+          "value": 6.7237790325683084
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=0.0:a=2.0",
+          "value": 6.8758755064383354
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=0.0:a=4.0",
+          "value": 6.810990315226399
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=2.0:a=0.5",
+          "value": 6.8654352740105775
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=2.0:a=1.0",
+          "value": 6.829163881225778
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=2.0:a=2.0",
+          "value": 6.828747744832999
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=2.0:a=4.0",
+          "value": 6.781098514445017
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=4.0:a=0.5",
+          "value": 6.7833220887815235
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=4.0:a=1.0",
+          "value": 6.842363341756114
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=4.0:a=2.0",
+          "value": 6.7985935840172775
+        },
+        {
+          "family": "CM",
+          "name": "CM:full:b=4.0:a=4.0",
+          "value": 6.751050601966741
+        },
+        {
+          "family": "Pade",
+          "name": "anomalous[3/2]",
+          "value": 6.855173039365455
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[3/2]:b=0.0",
+          "value": 6.876833835383413
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[3/2]:b=1.0",
+          "value": 6.885030757681118
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[3/2]:b=2.0",
+          "value": 6.898741354050222
+        },
+        {
+          "family": "Pade",
+          "name": "anomalous[2/3]",
+          "value": 6.991599408695308
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[2/3]:b=1.0",
+          "value": 6.1690367061961044
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[2/3]:b=2.0",
+          "value": 6.379624370658254
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[2/3]:b=4.0",
+          "value": 6.544727760431117
+        },
+        {
+          "family": "PBL",
+          "name": "PBL:anomalous[2/3]:b=8.0",
+          "value": 6.689243037420621
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=0.0:a=0.5",
+          "value": 7.589729907350422
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=0.0:a=1.0",
+          "value": 6.712759699883931
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=0.0:a=2.0",
+          "value": 6.835742376383063
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=0.0:a=4.0",
+          "value": 6.703922264279833
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=2.0:a=0.5",
+          "value": 6.856436403133815
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=2.0:a=1.0",
+          "value": 6.791909329711936
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=2.0:a=2.0",
+          "value": 6.720798325076832
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=2.0:a=4.0",
+          "value": 6.548629283378922
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=4.0:a=0.5",
+          "value": 6.762815042728828
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=4.0:a=1.0",
+          "value": 6.770778949709913
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=4.0:a=2.0",
+          "value": 6.621361859495899
+        },
+        {
+          "family": "CM",
+          "name": "CM:anomalous:b=4.0:a=4.0",
+          "value": 6.41775814060152
+        }
+      ],
+      "rejected": [
+        {
+          "name": "PBL:full[3/2]:b=4.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:full[3/2]:b=8.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:full[2/3]:b=0.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:full[2/3]:b=1.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:full[2/3]:b=2.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:full[2/3]:b=4.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:anomalous[3/2]:b=4.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:anomalous[3/2]:b=8.0",
+          "defect": "positive-axis pole"
+        },
+        {
+          "name": "PBL:anomalous[2/3]:b=0.0",
+          "defect": "positive-axis pole"
+        }
+      ],
+      "order": 5,
+      "partial_sums": [
+        7.779197254375612,
+        4.143541754950381,
+        17.44082920605183,
+        -40.39322180345166,
+        227.7837496538942
+      ]
+    }
+  }
+}

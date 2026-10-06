@@ -1,0 +1,50 @@
+{
+  "header": {
+    "description": "O(N) x F4 Phi-only quartic RG, one-/two-loop beta and two-loop field anomalous dimension; one-loop bilinear anomalous dimensions; collision boundary to available order",
+    "dimension": "d=4+epsilon_prime; epsilon_prime=d-4>0",
+    "couplings": [
+      "u",
+      "v",
+      "z"
+    ],
+    "invariants": {
+      "I1": "(Tr M)^2",
+      "I2": "Tr(M^2)",
+      "I3": "Q.C Q.C; Q.C=d.CAB M.AB; M.AB=sum_a Phi.aA Phi.aB"
+    },
+    "beta": "beta_i=epsilon_prime*g_i+b1_i+b2_i; index order(u,v,z)",
+    "gammaPhi": "gamma is two-loop correction to DeltaPhi=(d-2)/2+gammaPhi; one-loop field correction zero",
+    "bilinears": "mass1 and mass26 are one-loop gamma_TrM and gamma_Q; Delta=d-2+gamma_bilinear. No two-loop bilinear gamma supplied.",
+    "coefficient_encoding": "polynomials copied exactly as strings; Nq coefficients copied as receipt numerical values, not claimed exact algebraic constants",
+    "provenance": {
+      "calculation_date": "2026-10-04",
+      "source_receipts": {
+        "quartic_rg.json": "d38a890e2ef1eacb72a3331eb509e6e1723f53d28fd9bd67f6f78aa1f469d7f6",
+        "identification.json": "cdae568620aca903f201d5119d37c1fba3f9d99606662fffb3825fc4e111858a",
+        "fixed_points.json": "59fda1bd793d87eb73d1d6a87a62bc1fd558ca9898c7bd508ea081e428bcd429"
+      }
+    }
+  },
+  "b1": [
+    "26*N*u**2 + 2*N*u*v + 8*u**2 + 54*u*v + 4*u*z + 3*v**2 + 2*v*z/7 + 15*z**2/98",
+    "N*v**2 + 12*u*v + 30*v**2 + 32*v*z/7 + z**2/49",
+    "2*N*v*z + N*z**2 + 12*u*z - 2*v*z - z**2"
+  ],
+  "b2": [
+    "-234*N*u**3 - 22*N*u**2*v - 135*N*u*v**2/2 - 10*N*u*v*z - 5*N*u*z**2 - 3*N*v**3 - N*v**2*z/2 - 59*N*v*z**2/98 - 15*N*z**3/98 - 42*u**3 - 594*u**2*v - 44*u**2*z - 217*u*v**2/2 - 94*u*v*z/7 + 120*u*z**2/49 - 87*v**3 - 19*v**2*z - 233*v*z**2/49 - 71*z**3/686",
+    "-130*N*u**2*v - 22*N*u*v**2 - 87*N*v**3/2 - 9*N*v**2*z - 66*N*v*z**2/49 - N*z**3/49 - 82*u**2*v - 630*u*v**2 - 524*u*v*z/7 - 12*u*z**2/49 - 285*v**3/2 - 32*v**2*z + 136*v*z**2/49 + 27*z**3/343",
+    "-130*N*u**2*z - 34*N*u*v*z - 12*N*u*z**2 - 17*N*v**2*z/2 + 9*N*v*z**2/7 + 20*N*z**3/49 - 82*u**2*z - 246*u*v*z - 8*u*z**2 + 55*v**2*z/2 - 38*v*z**2/7 + 47*z**3/49"
+  ],
+  "gamma": "13*N*u**2/2 + N*u*v/2 + 27*N*v**2/8 + N*v*z/2 + N*z**2/4 + u**2/2 + 27*u*v/2 + u*z + 29*v**2/8 + v*z/2 - 3*z**2/14",
+  "mass1": "26*N*u + N*v + 2*u + 27*v + 2*z",
+  "mass26": "N*v + N*z + 2*u + v - 6*z/7",
+  "normalization": "V=(16*pi^2)*mu^(-eps)*(u I1+v I2+z I3)/8; beta=eps*g+b1+b2; gamma=DeltaPhi-(d-2)/2",
+  "G1": "same tensor contractions: O(26N) and explicit O(n) / Ising checks in gate_on.py",
+  "critical_boundary": {
+    "definition": "Nq(epsilon_prime)=Nq0+Nq1*epsilon_prime+O(epsilon_prime^2)",
+    "Nq0": 24.943628171553364,
+    "Nq1": 26.588121088000598,
+    "family": "26-only; collides with singlet+26",
+    "classification": "complex at N=7 for small positive epsilon_prime; no d=5 extrapolation claimed"
+  }
+}
