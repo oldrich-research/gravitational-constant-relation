@@ -16,6 +16,15 @@ Read it at three depths on **[research.oldrich.me](https://research.oldrich.me/)
 [for everyone](https://research.oldrich.me/explained/) · [facts](https://research.oldrich.me/facts/) ·
 [theory](https://research.oldrich.me/theory/) — also [in Czech](https://research.oldrich.me/cs/).
 
+## The film
+
+<a href="https://research.oldrich.me/#film"><img src="film/g-decode-film.jpg" width="300" alt="Film poster: a pencil-drawn apple under the words 'A layman with the same $200/month AI you use just wrote a formula that predicts the strength of gravity.'"></a>
+
+A 2 min 20 s film for everyone: the formula, how closely it matches the best measurement, why the match alone is weak
+evidence, and which test could prove it wrong. On-screen text in English; works without sound.
+[Watch it on research.oldrich.me](https://research.oldrich.me/#film) ·
+[download the MP4 (16 MB)](https://github.com/oldrich-research/gravitational-constant-relation/releases/download/paper-2026-10/g-decode-film.mp4).
+
 ## In plain words
 
 - Between two electrons, gravity is weaker than their electric repulsion by a factor of about 10⁴³. Standard physics treats
@@ -80,6 +89,7 @@ without review in July 2026. The Zenodo records are the citable archive.
 | `2026-10/README.md`, `2026-10/SHA256SUMS` | deposit guide, checksums |
 | `lookelsewhere-audit.tar.gz` (53 MB) | asset of the GitHub release `paper-2026-10` and of the Zenodo record |
 | `paper.pdf`, `paper_source/`, `public_proof_package/` | May 2026 paper and its search package (its statistical reading is superseded by the October paper, section "Agreement is not a discovery significance") |
+| `film/g-decode-film.jpg` | poster of the 2 min 20 s film; the film itself (`g-decode-film.mp4`, 16 MB) is an asset of the release `paper-2026-10` |
 | `README-2026-05.md`, `FAQ-2026-05.md` | README and FAQ as written for the May paper, kept verbatim; superseded where the October paper differs (`FAQ.md` points there) |
 
 ## How to cite
