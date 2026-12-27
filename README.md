@@ -5,8 +5,9 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
 A layman directing commercially available AI wrote down a formula that predicts the strength of gravity — a number physicists
-have measured for 340 years and never predicted. This repository holds the two papers that state the formula, test it, and
-list the measurements that can kill it.
+have measured for 340 years and never predicted. This repository holds the two papers on the formula (May and October 2026): they state it, test it, and
+list the measurements that can kill it. The later paper *Shadow or law?* has [its own repository](https://github.com/oldrich-research/shadow-or-law);
+everything published is listed on [research.oldrich.me/papers](https://research.oldrich.me/papers/).
 
 **Latest: October 2026** — *The gravitational coupling of the electron as a power of the fine-structure constant: the relation
 α_G = (4/3) α²¹ exp(−5α/2), its B₃ heat-kernel form, and falsifiable predictions* — DOI
@@ -64,10 +65,17 @@ evidence, and which test could prove it wrong. On-screen text in English; works 
    | `G` as above (H1) | ≥ 2 independent 10-ppm methods; no date |
    | normal neutrino mass ordering (one mass-term sign, not derived) | JUNO high statistics, ~2031 |
    | leptonic CP phase 0° or 180° (H5) | Hyper-K (aim 2028), DUNE (beam 2031) |
-   | Σm_ν = 87.76–89.02 meV (H3, heavier assignment) | DESI, Euclid, CMB — already outside the 95% limits within ΛCDM (2.8σ); 0.8–1.4σ within w₀w_aCDM |
+   | Σm_ν = 87.76–89.02 meV (H3, heavier assignment) | DESI, Euclid, CMB — see the note below: outside the 95% limits within ΛCDM; within w₀w_aCDM the analyses disagree |
    | m_ββ in 3.4–5.4, 5.8–7.8, 15.2–16.3 or 17.7–18.6 meV (H3, H5, Majorana) | tonne-scale neutrinoless double-beta searches |
    | scalar of mass 4.8102 × 10⁻¹¹ eV (H3) | low-mass black-hole spins and ages |
 
+   *State of 27 December 2026, neutrino mass sum.* Within ΛCDM the target lies outside the limits of DESI with CMB data: 64.2 meV in the
+   October paper, 59.2 meV in DESI's analysis of August 2026 ([arXiv:2607.27410](https://arxiv.org/abs/2607.27410)). The 2.8σ of the October paper
+   count from a sum of zero; from the smallest sum that oscillations allow, about 58.7 meV, it is 1.9 to 2.0σ, and neither is a calibrated
+   significance. Within w₀w_aCDM DESI's own limits (166 meV, 128 with supernovae) allow the target, and a reanalysis finds 77 meV and excludes it
+   ([arXiv:2601.16165](https://arxiv.org/abs/2601.16165)). The registered rejection, two independent surveys below 85 meV, is not met: DESI is the only one.
+   *Correction to the black-hole test of the scalar.* The condition "at least 3 solar masses with χ > 0.98" needs an upper mass: by Eq. (22) mode 3 closes
+   above about 3.4 and mode 4 above about 4.5 solar masses, so the growth time must be given for each mode.
 5. **What the programme refuted** in its own earlier claims (October paper, "What this programme refuted").
 
 Not established: the physical source of 21, α/7 and 4/3; the five-dimensional theory itself; the neutrino assignment; a
@@ -115,6 +123,6 @@ without review in July 2026. The Zenodo records are the citable archive.
 
 ## Contact and license
 
-Oldřich Dvořák — `oldrich@oldrich.me`. Content: Creative Commons Attribution 4.0 International (CC BY 4.0).
+Oldřich Dvořák — `research@oldrich.me`. Content: Creative Commons Attribution 4.0 International (CC BY 4.0).
 
 This is the first result of the larger system I am building — the first one out, not the last.
