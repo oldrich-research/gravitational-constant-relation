@@ -4,8 +4,8 @@
 [![DOI May 2026](https://zenodo.org/badge/DOI/10.5281/zenodo.20120946.svg)](https://doi.org/10.5281/zenodo.20120946)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
-A layman directing commercially available AI wrote down a formula that predicts the strength of gravity — a number physicists
-have measured for 340 years and never predicted. This repository holds the two papers on the formula (May and October 2026): they state it, test it, and
+A layman directing commercially available AI wrote down a formula for the strength of gravity — a number physicists have been
+measuring for more than two centuries and no accepted theory can calculate. This repository holds the two papers on the formula (May and October 2026): they state it, test it, and
 list the measurements that can kill it. The later paper *Shadow or law?* has [its own repository](https://github.com/oldrich-research/shadow-or-law);
 everything published is listed on [research.oldrich.me/papers](https://research.oldrich.me/papers/).
 
@@ -21,14 +21,15 @@ Read it at three depths on **[research.oldrich.me](https://research.oldrich.me/)
 
 <a href="https://research.oldrich.me/#film"><img src="film/g-decode-film.jpg" width="300" alt="Film poster: a pencil-drawn apple under the words 'A layman with the same $200/month AI you use just wrote a formula that predicts the strength of gravity.'"></a>
 
-A 2 min 20 s film for everyone: the formula, how closely it matches the best measurement, why the match alone is weak
-evidence, and which test could prove it wrong. On-screen text in English; works without sound.
+A 2 min 20 s film for everyone: the formula, how closely it matches today's recommended value, why the match alone is weak
+evidence, and which test could prove it wrong. On-screen text in English; works without sound. One figure in the film is inaccurate:
+Newton's law is almost 340 years old, but the first laboratory measurement was published in 1798.
 [Watch it on research.oldrich.me](https://research.oldrich.me/#film) ·
 [download the MP4 (16 MB)](https://github.com/oldrich-research/gravitational-constant-relation/releases/download/paper-2026-10/g-decode-film.mp4).
 
 ## In plain words
 
-- Between two electrons, gravity is weaker than their electric repulsion by a factor of about 10⁴³. Standard physics treats
+- Between two electrons, gravity is weaker than their electric repulsion by a factor of about 4 × 10⁴². Standard physics treats
   the three numbers behind that gap — Newton's constant `G`, the fine-structure constant `α ≈ 1/137` and the electron mass
   `m_e` — as independent. The question: does the strength of electromagnetism fix the strength of gravity?
 - The formula has no adjustable parameter:
@@ -55,7 +56,7 @@ evidence, and which test could prove it wrong. On-screen text in English; works 
    the renormalization group is assembled to five loops and validated exactly against known limits; calibrated resummation
    gives `Δ_Φ = 1.576 ± 0.099` at d = 5, conditional on the fixed point existing. Under stated premises its real branch ends
    between four and six dimensions, and weakly coupled scalar compactification cannot carry its exponent to four dimensions.
-3. **Neutrinos.** Real lepton mass couplings give a CP phase of 0° or 180° (no symmetry is yet known to enforce them); the
+3. **Neutrinos.** If the neutrino mass coefficients and the charged-lepton diagonalizer are real in the same basis, the observed mixing angles give a CP phase of 0° or 180° (no symmetry is yet known to enforce this); the
    registered neutrino mass-sum band is corrected to 87.76–89.02 meV (a splitting-convention error).
 4. **Dated predictions and the data that decide them** (windows approximate; registration dates and falsifiers in the paper,
    Table VI, and in [`2026-10/registration_ledger.md`](2026-10/registration_ledger.md)):
@@ -70,10 +71,10 @@ evidence, and which test could prove it wrong. On-screen text in English; works 
    | scalar of mass 4.8102 × 10⁻¹¹ eV (H3) | low-mass black-hole spins and ages |
 
    *State of 27 December 2026, neutrino mass sum.* Within ΛCDM the target lies outside the limits of DESI with CMB data: 64.2 meV in the
-   October paper, 59.2 meV in DESI's analysis of August 2026 ([arXiv:2607.27410](https://arxiv.org/abs/2607.27410)). The 2.8σ of the October paper
+   October paper, 59.2 meV in DESI's analysis of July 2026 ([arXiv:2607.27410](https://arxiv.org/abs/2607.27410)). The 2.8σ of the October paper
    count from a sum of zero; from the smallest sum that oscillations allow, about 58.7 meV, it is 1.9 to 2.0σ, and neither is a calibrated
    significance. Within w₀w_aCDM DESI's own limits (166 meV, 128 with supernovae) allow the target, and a reanalysis finds 77 meV and excludes it
-   ([arXiv:2601.16165](https://arxiv.org/abs/2601.16165)). The registered rejection, two independent surveys below 85 meV, is not met: DESI is the only one.
+   ([arXiv:2601.16165](https://arxiv.org/abs/2601.16165)). The registered rule rejects the assignment when two independent Stage-IV BAO or supernova probes, each combined with CMB data, give 95% upper limits below 85 meV under a weak positive-sum prior and reviews agree on a limit below 87 meV. It is not met: different analyses of DESI count as one probe. The warning line of 80 meV was already crossed when it was registered on 1 July.
    *Correction to the black-hole test of the scalar.* The condition "at least 3 solar masses with χ > 0.98" needs an upper mass: by Eq. (22) mode 3 closes
    above about 3.4 and mode 4 above about 4.5 solar masses, so the growth time must be given for each mode.
 5. **What the programme refuted** in its own earlier claims (October paper, "What this programme refuted").
