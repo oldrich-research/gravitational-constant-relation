@@ -1,14 +1,15 @@
 cff-version: 1.2.0
-message: "If you use this work, please cite the October 2026 paper below."
+message: "If you use this work, please cite version 2 (December 2026) of the October 2026 paper below."
 title: "The gravitational coupling of the electron as a power of the fine-structure constant: the relation α_G = (4/3) α^21 exp(−5α/2), its B_3 heat-kernel form, and falsifiable predictions"
 type: dataset
 authors:
   - family-names: "Dvořák"
     given-names: "Oldřich"
-doi: "10.5281/zenodo.23157146"
-date-released: "2026-10-06"
+doi: "10.5281/zenodo.25793298"
+version: "2"
+date-released: "2027-01-01"
 license: "CC-BY-4.0"
-url: "https://doi.org/10.5281/zenodo.23157146"
+url: "https://doi.org/10.5281/zenodo.25793298"
 repository-code: "https://github.com/oldrich-research/gravitational-constant-relation"
 preferred-citation:
   type: article
@@ -17,11 +18,11 @@ preferred-citation:
     - family-names: "Dvořák"
       given-names: "Oldřich"
   year: 2026
-  month: 10
+  month: 12
   publisher:
     name: "Zenodo"
-  doi: "10.5281/zenodo.23157146"
-  url: "https://doi.org/10.5281/zenodo.23157146"
+  doi: "10.5281/zenodo.25793298"
+  url: "https://doi.org/10.5281/zenodo.25793298"
 references:
   - type: article
     title: "A High-Precision Phenomenological Relation for Newton's Constant"
